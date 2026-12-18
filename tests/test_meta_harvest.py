@@ -148,7 +148,8 @@ def test_pagination_stops_when_no_next_or_empty_page():
 
 def test_normalize_maps_meta_record_to_ads_row():
     ad = normalize(record(), "DE", "vape", TOKEN)
-    assert ad.ad_id == "111"
+    assert ad.ad_id == "meta:111"
+    assert json.loads(ad.raw)["id"] == "111"
     assert ad.platform == "meta"
     assert ad.region == "DE"
     assert ad.advertiser == "Puff Store"
@@ -163,7 +164,7 @@ def test_normalize_maps_meta_record_to_ads_row():
 
 def test_normalize_handles_missing_fields_and_ambiguous_terms():
     ad = normalize({"id": 5, "page_name": "Velo"}, "FR", "Velo", TOKEN)
-    assert ad.ad_id == "5"
+    assert ad.ad_id == "meta:5"
     assert ad.ad_text == ""
     assert ad.first_shown == "" and ad.last_shown == ""
     assert ad.video_url == ""
@@ -190,22 +191,25 @@ def test_store_dedupes_and_harvest_logs(tmp_path):
     total = harvest(lib, conn, ["DE"], ["vape", "snus"], 100)
     assert total == 4  # rows written, counting repeats
     rows = conn.execute("SELECT ad_id, platform, matched_term FROM ads ORDER BY ad_id").fetchall()
-    assert rows == [("1", "meta", "snus"), ("2", "meta", "snus")]
+    assert rows == [("meta:1", "meta", "snus"), ("meta:2", "meta", "snus")]
     log = conn.execute("SELECT region, term, fetched FROM harvest_log ORDER BY id").fetchall()
     assert log == [("DE", "vape", 2), ("DE", "snus", 2)]
 
     # re-running replaces rather than duplicates
     store(conn, [normalize(record("1", page_name="Renamed"), "FR", "vape", TOKEN)])
     assert conn.execute("SELECT COUNT(*) FROM ads").fetchone()[0] == 2
-    assert conn.execute("SELECT region, advertiser FROM ads WHERE ad_id='1'").fetchone() == (
+    assert conn.execute("SELECT region, advertiser FROM ads WHERE ad_id='meta:1'").fetchone() == (
         "FR", "Renamed")
     tables = {r[0] for r in conn.execute("SELECT name FROM sqlite_master WHERE type='table'")}
     assert {"ads", "harvest_log"} <= tables
     cols = [r[1] for r in conn.execute("PRAGMA table_info(ads)")]
     import tiktok_harvest
-    with sqlite3.connect(":memory:") as tiktok_db:
+    tiktok_db = sqlite3.connect(":memory:")
+    try:
         tiktok_db.executescript(tiktok_harvest.SCHEMA)
         assert cols == [r[1] for r in tiktok_db.execute("PRAGMA table_info(ads)")]
+    finally:
+        tiktok_db.close()
     conn.close()
 
 
@@ -283,7 +287,7 @@ def test_single_query_failure_does_not_stop_sweep(tmp_path, capsys):
     total = harvest(lib, conn, ["DE"], ["vape", "snus"], 10)
     assert total == 1
     assert len(session.calls) == 2
-    assert conn.execute("SELECT ad_id FROM ads").fetchall() == [("7",)]
+    assert conn.execute("SELECT ad_id FROM ads").fetchall() == [("meta:7",)]
     log = conn.execute("SELECT term, fetched FROM harvest_log ORDER BY id").fetchall()
     assert log == [("vape", 0), ("snus", 1)]
     assert "error DE/vape" in capsys.readouterr().err
@@ -299,7 +303,7 @@ def test_connection_error_message_does_not_leak_token(tmp_path, capsys):
     harvest(lib, conn, ["DE"], ["vape", "snus"], 10)
     err = capsys.readouterr().err
     assert TOKEN not in err
-    assert conn.execute("SELECT ad_id FROM ads").fetchall() == [("8",)]
+    assert conn.execute("SELECT ad_id FROM ads").fetchall() == [("meta:8",)]
     conn.close()
 
 
@@ -359,3 +363,91 @@ def test_defaults_match_tiktok_harvester():
     assert meta_harvest.AMBIGUOUS == tiktok_harvest.AMBIGUOUS
     ap_default = meta_harvest.DEFAULT_REGIONS
     assert ap_default == "FR,DE,IT,ES,GB,PL,NL,SE"
+
+
+def test_missing_meta_id_does_not_become_bare_prefix():
+    assert normalize({"page_name": "x"}, "DE", "vape", TOKEN).ad_id == ""
+    assert normalize({"id": None}, "DE", "vape", TOKEN).ad_id == ""
+    assert normalize({"id": ""}, "DE", "vape", TOKEN).ad_id == ""
+
+
+def test_meta_id_does_not_overwrite_tiktok_row_with_same_numeric_id(tmp_path):
+    import tiktok_harvest
+
+    conn = init_db(tmp_path / "ads.db")
+    tiktok_ad = tiktok_harvest.normalize({"id": "111", "name": "TikTok Shop"}, "DE", "vape")
+    tiktok_harvest.store(conn, [tiktok_ad])
+
+    lib, _ = make_lib([FakeResponse(200, {"data": [record("111")]})])
+    harvest(lib, conn, ["DE"], ["vape"], 10)
+
+    rows = conn.execute(
+        "SELECT ad_id, platform, advertiser FROM ads ORDER BY ad_id").fetchall()
+    assert rows == [("111", "tiktok", "TikTok Shop"), ("meta:111", "meta", "Puff Store")]
+    conn.close()
+
+
+# --- malformed success responses -----------------------------------------
+
+def test_200_non_json_is_retried_then_recovers():
+    lib, session = make_lib([
+        FakeResponse(200, None, text="<html>truncated"),
+        FakeResponse(200, {"data": [record("1")]}),
+    ])
+    assert [a["id"] for a in lib.paginate("DE", "vape", 10)] == ["1"]
+    assert len(session.calls) == 2
+
+
+def test_200_non_json_persistent_raises_instead_of_ending_quietly(tmp_path, capsys):
+    lib, session = make_lib([FakeResponse(200, None, text="<html>oops")] * 3,
+                            max_attempts=3)
+    with pytest.raises(meta_harvest.TransientError, match="not valid JSON"):
+        list(lib.paginate("DE", "vape", 10))
+    assert len(session.calls) == 3
+
+    # through harvest(), the failure is reported and the next query still runs
+    conn = init_db(tmp_path / "ads.db")
+    lib, _ = make_lib([FakeResponse(200, None, text="<html>oops")] * 3
+                      + [FakeResponse(200, {"data": [record("9")]})], max_attempts=3)
+    harvest(lib, conn, ["DE"], ["vape", "snus"], 10)
+    assert "error DE/vape" in capsys.readouterr().err
+    assert conn.execute("SELECT ad_id FROM ads").fetchall() == [("meta:9",)]
+    conn.close()
+
+
+def test_200_json_that_is_not_an_object_is_transient():
+    lib, session = make_lib([FakeResponse(200, [], text="[]")] * 2, max_attempts=2)
+    with pytest.raises(meta_harvest.TransientError, match="not a JSON object"):
+        list(lib.paginate("DE", "vape", 10))
+    assert len(session.calls) == 2
+
+    lib, session = make_lib([FakeResponse(200, [], text="[]"),
+                             FakeResponse(200, {"data": [record("1")]})])
+    assert [a["id"] for a in lib.paginate("DE", "vape", 10)] == ["1"]
+
+
+def test_malformed_error_message_redacts_token():
+    lib, _ = make_lib([FakeResponse(200, None, text=f"bad access_token={TOKEN}")] * 2,
+                      max_attempts=2)
+    with pytest.raises(meta_harvest.TransientError) as exc:
+        list(lib.paginate("DE", "vape", 10))
+    assert TOKEN not in str(exc.value)
+
+
+@pytest.mark.parametrize("status,exc_name", [
+    (429, "RateLimited"),
+    (500, "TransientError"),
+    (503, "TransientError"),
+])
+def test_non_json_error_statuses_keep_their_meaning(status, exc_name):
+    lib, session = make_lib([FakeResponse(status, None, text="<html>")] * 2, max_attempts=2)
+    with pytest.raises(getattr(meta_harvest, exc_name)):
+        list(lib.paginate("DE", "vape", 10))
+    assert len(session.calls) == 2
+
+
+def test_non_json_4xx_is_still_a_plain_error():
+    lib, session = make_lib([FakeResponse(400, None, text="<html>")])
+    with pytest.raises(RuntimeError):
+        list(lib.paginate("DE", "vape", 10))
+    assert len(session.calls) == 1

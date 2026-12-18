@@ -214,8 +214,9 @@ class MetaAdLibrary:
 
         try:
             payload = r.json()
+            parsed = True
         except ValueError:
-            payload = {}
+            payload, parsed = None, False
         error = payload.get("error") if isinstance(payload, dict) else None
         code = error.get("code") if isinstance(error, dict) else None
         message = self._redact(str(error.get("message", ""))) if isinstance(error, dict) else ""
@@ -228,6 +229,13 @@ class MetaAdLibrary:
             raise TransientError(f"http {r.status_code}: {message or 'server error'}")
         if error or r.status_code >= 400:
             raise RuntimeError(f"http {r.status_code}, code {code}: {message or 'request failed'}")
+        # A 2xx body that is not a JSON object is a broken response, not an
+        # empty page. Treat it as transient so it is retried instead of
+        # silently ending the query.
+        if not parsed or not isinstance(payload, dict):
+            kind = "not valid JSON" if not parsed else "not a JSON object"
+            snippet = self._redact((getattr(r, "text", "") or "")[:120]).replace(chr(10), " ")
+            raise TransientError(f"http {r.status_code}: response body is {kind}: {snippet!r}")
         return payload
 
     def _get_with_retry(self, url: str, params: dict | None, country: str, term: str) -> dict:
@@ -287,9 +295,13 @@ def _join_text(raw: dict) -> str:
 def normalize(raw: dict, region: str, term: str, token: str = "") -> Ad:
     """Flatten an Ad Library record into the shared ads schema."""
     clean = _scrub(raw, token)
+    raw_id = str(clean.get("id") or "").strip()
     reach = clean.get("eu_total_reach")
     return Ad(
-        ad_id=str(clean.get("id", "")),
+        # The ads table is shared with TikTok and keyed on ad_id alone, so
+        # prefix Meta ids to keep a numeric collision from replacing a TikTok
+        # row. The original Library ID stays in raw.
+        ad_id=f"meta:{raw_id}" if raw_id else "",
         platform="meta",
         region=region,
         # The Page that ran the ad is the closest thing to an advertiser name
