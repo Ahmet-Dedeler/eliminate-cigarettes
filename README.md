@@ -1,141 +1,47 @@
 # eliminate-cigarettes
 
-> **Correction, 26 December 2026.** Earlier versions wrongly named *Velo Marketing
-> Limited* as a British American Tobacco company. It is an unrelated agency whose
-> ads are for Cisco. They also gave Skruf Snus AB the wrong parent (it is Imperial
-> Brands) and labelled ads by advertiser name rather than by what the ad shows, so
-> many "snus" ads were really tobacco-free pouches. All earlier totals are
-> withdrawn while every ad is checked again. Do not cite them.
+Finds nicotine and tobacco ads in the public ad archives that big platforms must publish in the EU, checks each one by eye against the law of the country it ran in, and reports it.
 
-Continuous surveillance of tobacco and nicotine advertising, built from the ad
-archives platforms are legally required to publish.
+**Results: [ahmet-dedeler.github.io/eliminate-cigarettes](https://ahmet-dedeler.github.io/eliminate-cigarettes/)**
 
-## Why this exists
+In December 2026 Google was still showing nicotine pouch ads in Denmark, Poland and the Netherlands, which ban them. We opened and saved 19, and reported them to Google on 27 December 2026.
 
-The tobacco endgame report ASH USA published in May 2026 argues the bottleneck
-is not public opinion — 72% already support phasing out cigarettes — but
-capacity. Tobacco control receives 0.3% of global health aid to fight a $965bn
-industry.
+> **Correction, 26 December 2026.** Earlier versions wrongly named *Velo Marketing Limited* as a British American Tobacco company. It is an unrelated agency, and the ads of theirs we opened were for Cisco. They also gave Skruf Snus AB the wrong parent (it is Imperial Brands) and labelled ads by the advertiser's name instead of by what the ad shows. All earlier totals and the removal experiment are withdrawn. Please don't cite them.
 
-Meanwhile there is a data source almost nobody is using. Article 39 of the EU
-Digital Services Act requires very large platforms to publish a public,
-queryable archive of every ad they serve. Those same platforms ban nicotine
-advertising outright. So the archives are, in effect, the platforms publishing
-evidence of their own policy failures — and as of this writing exactly one
-peer-reviewed tobacco study has ever used one.
+## The rule this project runs on
 
-Everyone else in this field attacks the hard surface: organic and influencer
-content on gated platforms. That work matters and is much harder. The paid-ad
-surface is open, structured, updated daily, and unwatched. Notably, Vital
-Strategies' Canary — the only continuous tobacco marketing monitor in existence
-— explicitly excludes paid advertising from its methodology.
+**A company name says nothing about an ad.** Searching for nicotine words in advertiser names turned up a jeweller, a hot tub shop, a car mechanic, a candy seller and a recruitment campaign. So nothing gets named in public until the ad itself has been opened, read and saved.
 
-## What's here
+| Step | Where |
+|---|---|
+| Find candidates by advertiser name | `src/google_harvest.py`, `src/classify.py` |
+| Open each ad, save a screenshot, write down what it says | by hand, into `evidence/ads.json` and `docs/ads/` |
+| Match the product and country to the law | [docs/law.md](docs/law.md) |
+| Report it | [docs/where-to-report.md](docs/where-to-report.md) |
+| Publish | `python3 src/build_site.py` |
 
-```
-src/tiktok_harvest.py    TikTok Commercial Content Library harvester
-src/google_harvest.py    Google Ads Transparency Center harvester (BigQuery)
-src/evidence.py          Corpus -> evidence packets with policy citations
-data/ads.db              SQLite corpus
-evidence/                Generated reports
-```
-
-## Current state
-
-Google harvester works and is the workhorse: 3,905 tobacco/nicotine creatives
-from 123 advertisers, 1,124 of them shown in the last 60 days. Fifteen are
-subsidiaries of Big Tobacco — British American Tobacco, Japan Tobacco, Imperial
-Tobacco — advertising across up to 32 regions.
-
-TikTok harvester works but is rate-limited to roughly 12 requests per IP before
-a multi-minute cooldown. A full sweep needs proxy rotation. The archive is large
-(18,998 ads match "vape" in France alone), so this is worth doing properly.
-
-Meta is deliberately not implemented. Meta retains no archive for commercial
-ads — only political and social-issue ads are kept — so paused ads vanish and
-the surface is not observable this way.
+Everything the scripts produce before the second step is a lead, not a finding. That includes the dossiers from `src/evidence.py`. Don't send them to anyone without opening the ads.
 
 ## Running it
 
 ```bash
-python3 src/google_harvest.py --limit 50000
-python3 src/evidence.py
+python3 src/google_harvest.py --limit 50000   # candidates from Google's public BigQuery data
+python3 src/build_site.py                     # evidence/ads.json -> docs/index.html
+python3 -m pytest -q tests
 ```
 
-The Google harvester needs a billing-enabled GCP project. The table is ~146 GB
-and BigQuery bills roughly $0.73/TB scanned, so queries select narrowly.
+The harvester needs a Google Cloud project. The table is about 146 GB, so one full scan uses about 15% of BigQuery's free monthly terabyte. Do a dry run first.
 
-```bash
-python3 src/tiktok_harvest.py --regions FR,DE,GB --max-per-query 200
-```
+TikTok (`src/tiktok_harvest.py`) works but gets rate-limited after about 12 requests. Meta isn't implemented yet. It keeps ads shown to people in the EU [for a year](https://about.fb.com/news/2023/08/new-features-and-additional-transparency-measures-as-the-digital-services-act-comes-into-effect/).
 
-## Precision over recall, deliberately
+## Things that will trip you up
 
-This produces accusatory output about named companies, so the matching is
-tuned to avoid false positives even at the cost of missing real ones.
+- Google drops an ad from the archive about a year after it last ran. A missing ad was not necessarily removed.
+- Removed ads stay in a separate table with no advertiser and no content. Save the ad before you report it.
+- "Times shown" is a range, covers a limited period and counts showings, not people.
+- Looking up ads quickly gets you blocked. Go slowly, and stop if you see a CAPTCHA.
+- Google's archive doesn't cover the UK, so the UK advertising regulator can't act on anything here.
 
-Advertisers are matched on their **registered legal name**, not on creative
-content. Known collisions are excluded by hand — for instance *Philip Morris &
-Son* is a countrywear retailer in Hereford with no connection to Philip Morris
-International, and naming them would be defamatory.
+## Contributing
 
-The consequence is low recall. Any advertiser whose registered name doesn't
-name the product is invisible to this method, which is probably most of the
-grey market. Closing that gap means classifying creative content, and that
-should not ship until its error rate is measured.
-
-## What this does not do
-
-It does not file anything. Generating an evidence packet and submitting it to a
-regulator are separate steps, and submission is a human decision.
-
-## Where complaints would go
-
-Researched but not acted on:
-
-- **UK ASA** — ruled out, and it is worth saying why. The ASA looked like the
-  strongest single lever: one complaint can trigger action, and ASH, STOP and
-  CTFK jointly got BAT banned from Instagram e-cigarette promotion in 2019. But
-  the ASA's remit is advertising addressed to UK consumers, and **this corpus
-  contains zero creatives served to GB.** Not few — none.
-
-  The trap was that UK-*registered* advertisers are all over the corpus: SNUS VIKINGS
-  LTD (39), even Imperial
-  Tobacco Holdings (2007) Limited. Every one of them serves into EEA states and
-  Turkey, never into the UK. Advertiser HQ is not ad reach, and reading the
-  first as the second would have produced a complaint about ads that never
-  appeared in the country. Google's DSA archive covers the EEA because the DSA
-  is EU law; post-Brexit the UK simply is not in it.
-- **FDA CTP** — Form 3779, open to anyone, but the entire national public
-  complaint channel handles ~6,000 reports/year and follow-through is weak
-  (43% of warned retailers still sold the flagged products).
-- **EU DSA Article 22 trusted flagger** — status granted by a national Digital
-  Services Coordinator, EU-based entities only, covers Meta/TikTok/YouTube
-  EU-wide. There is currently **no tobacco or public-health trusted flagger
-  among the 70+ designated.** That slot is empty.
-
-## Sources
-
-- ASH USA, *Tobacco Endgame Report*, May 2026
-- Google Ads policy: "Ads for tobacco or any products containing tobacco are
-  not allowed" — https://support.google.com/adspolicy/answer/16489929
-- TikTok ad policy: "We do not allow ad content and landing pages to show,
-  promote, or sell tobacco, nicotine, or related products" —
-  https://ads.tiktok.com/help/article/tiktok-ads-policy-dangerous-products-or-services
-
-
-
-## Evidence dossiers (HTML / PDF)
-
-```bash
-python3 src/classify.py                      # populate advertiser_class first
-python3 src/evidence.py --format html        # one print-ready dossier per advertiser
-pip install weasyprint                       # optional, for PDF output
-python3 src/evidence.py --format pdf --advertiser "british american"
-```
-
-Dossiers are written to `evidence/dossiers/` and show the advertiser ID, the policy
-clause breached and each creative with its permanent link. To include a screenshot,
-save it as `evidence/screenshots/<creative_id>.png` (or `.jpg`/`.webp`, max 1.5 MB);
-it is embedded automatically. Only `verified` advertisers are included; use
-`--include-likely` for internal review only.
+See [CONTRIBUTING.md](CONTRIBUTING.md). If a company or an ad is listed wrongly, open an issue or write to nicotine-ad-evidence@agentmail.to.

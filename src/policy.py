@@ -1,6 +1,9 @@
 """
 Which rule does a given ad actually breach?
 
+OUT OF DATE: the national law tables below are from July 2026 and parts are wrong.
+Use docs/law.md for anything that leaves this repo.
+
 Two separate questions, deliberately never merged:
 
   1. Does it breach the PLATFORM'S advertising policy? A contract question.

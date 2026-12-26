@@ -1,0 +1,603 @@
+{
+ "scan_date": "2026-12-26",
+ "opened": "2026-12-26/27",
+ "ads": [
+  {
+   "id": "CR04700780347569209345",
+   "advertiser": "Nikotabako sp. z o.o.",
+   "advertiser_country": "PL",
+   "url": "https://adstransparency.google.com/advertiser/AR02286603703211261953/creative/CR04700780347569209345",
+   "format": "IMAGE",
+   "product": "CUBA nicotine pouches",
+   "text": "Cuba Black Mango",
+   "english": "Shopping-style ad with a picture of the can, which reads \"CUBA, MANGO, NICOTINE POUCHES\". Seller \"Nicotobacco Factory\"",
+   "shown": [
+    {
+     "country": "DK",
+     "first_shown": "2026-07-03",
+     "last_shown": "2026-12-26",
+     "shown_min": 100000,
+     "shown_max": 125000,
+     "counted_to": "2026-09-27"
+    }
+   ],
+   "other_countries": [
+    "AT",
+    "BG",
+    "CZ",
+    "DE",
+    "EE",
+    "ES",
+    "GR",
+    "IE",
+    "IT",
+    "PT",
+    "RO",
+    "SE",
+    "SK"
+   ]
+  },
+  {
+   "id": "CR04388285811376783361",
+   "advertiser": "Nikotabako sp. z o.o.",
+   "advertiser_country": "PL",
+   "url": "https://adstransparency.google.com/advertiser/AR02286603703211261953/creative/CR04388285811376783361",
+   "format": "IMAGE",
+   "product": "CUBA nicotine pouches",
+   "text": "Cuba Black Ice Berry Limited…",
+   "english": "Shopping-style ad with a picture of the can, seller \"Nicotobacco Factory\"",
+   "shown": [
+    {
+     "country": "DK",
+     "first_shown": "2026-08-03",
+     "last_shown": "2026-12-25",
+     "shown_min": 3000,
+     "shown_max": 4000,
+     "counted_to": "2026-09-27"
+    }
+   ],
+   "other_countries": [
+    "AT",
+    "CZ",
+    "DE",
+    "EE",
+    "ES",
+    "GR",
+    "IT",
+    "PT",
+    "RO",
+    "SE",
+    "SK"
+   ]
+  },
+  {
+   "id": "CR04577108516627546113",
+   "advertiser": "Nikotabako sp. z o.o.",
+   "advertiser_country": "PL",
+   "url": "https://adstransparency.google.com/advertiser/AR02286603703211261953/creative/CR04577108516627546113",
+   "format": "TEXT",
+   "product": "CUBA nicotine pouches",
+   "text": "CUBA LIMITED EDITION Nicotine Pouches & Snus | Nicotobacco. Cuba Limited Edition nicotine pouches by Nicotobacco. Discover exclusive flavours, a special limited-edition collection and tobacco-free nicotine pouches.",
+   "english": "",
+   "shown": [
+    {
+     "country": "DK",
+     "first_shown": "2026-08-18",
+     "last_shown": "2026-12-25",
+     "shown_min": 0,
+     "shown_max": 1000,
+     "counted_to": "2026-09-27"
+    }
+   ],
+   "other_countries": [
+    "AT",
+    "BG",
+    "CZ",
+    "DE",
+    "EE",
+    "ES",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ]
+  },
+  {
+   "id": "CR06495570730149740545",
+   "advertiser": "Nikotabako sp. z o.o.",
+   "advertiser_country": "PL",
+   "url": "https://adstransparency.google.com/advertiser/AR02286603703211261953/creative/CR06495570730149740545",
+   "format": "TEXT",
+   "product": "CUBA, Baron and Ninja nicotine pouches",
+   "text": "Nicotine Pouches - Direct from the Factory - Exceptional Quality. CUBA, Baron, Ninja nicotine pouches direct from manufacturer. Better Prices & Fresh Stock. Fast shipping – orders from €25. Exclusive promotions & limited drops.",
+   "english": "",
+   "shown": [
+    {
+     "country": "DK",
+     "first_shown": "2026-12-03",
+     "last_shown": "2026-12-03",
+     "shown_min": null,
+     "shown_max": null,
+     "counted_to": null
+    }
+   ],
+   "other_countries": []
+  },
+  {
+   "id": "CR14433595944509374465",
+   "advertiser": "Nikotabako sp. z o.o.",
+   "advertiser_country": "PL",
+   "url": "https://adstransparency.google.com/advertiser/AR02286603703211261953/creative/CR14433595944509374465",
+   "format": "IMAGE",
+   "product": "CUBA nicotine pouches",
+   "text": "DON'T MISS WEEKLY SALE",
+   "english": "Banner with a pile of CUBA cans",
+   "shown": [
+    {
+     "country": "DK",
+     "first_shown": "2026-10-03",
+     "last_shown": "2026-12-25",
+     "shown_min": null,
+     "shown_max": null,
+     "counted_to": null
+    }
+   ],
+   "other_countries": [
+    "AT",
+    "BG",
+    "CZ",
+    "DE",
+    "EE",
+    "ES",
+    "HR",
+    "HU",
+    "IT",
+    "PL",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ]
+  },
+  {
+   "id": "CR15341723829575614465",
+   "advertiser": "Nikotabako sp. z o.o.",
+   "advertiser_country": "PL",
+   "url": "https://adstransparency.google.com/advertiser/AR02286603703211261953/creative/CR15341723829575614465",
+   "format": "IMAGE",
+   "product": "CUBA nicotine pouches",
+   "text": "DON'T MISS WEEKLY SALE",
+   "english": "Banner with a pile of CUBA cans",
+   "shown": [
+    {
+     "country": "DK",
+     "first_shown": "2026-10-03",
+     "last_shown": "2026-12-24",
+     "shown_min": null,
+     "shown_max": null,
+     "counted_to": null
+    }
+   ],
+   "other_countries": [
+    "AT",
+    "BG",
+    "CZ",
+    "DE",
+    "EE",
+    "ES",
+    "HR",
+    "HU",
+    "IT",
+    "PL",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ]
+  },
+  {
+   "id": "CR17704444575294160897",
+   "advertiser": "Nikotabako sp. z o.o.",
+   "advertiser_country": "PL",
+   "url": "https://adstransparency.google.com/advertiser/AR02286603703211261953/creative/CR17704444575294160897",
+   "format": "IMAGE",
+   "product": "CUBA nicotine pouches",
+   "text": "DON'T MISS WEEKLY SALE",
+   "english": "Banner with a pile of CUBA cans",
+   "shown": [
+    {
+     "country": "DK",
+     "first_shown": "2026-10-03",
+     "last_shown": "2026-12-23",
+     "shown_min": null,
+     "shown_max": null,
+     "counted_to": null
+    }
+   ],
+   "other_countries": [
+    "AT",
+    "BG",
+    "CZ",
+    "DE",
+    "EE",
+    "ES",
+    "IT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ]
+  },
+  {
+   "id": "CR14460695607599169537",
+   "advertiser": "Nikotabako sp. z o.o.",
+   "advertiser_country": "PL",
+   "url": "https://adstransparency.google.com/advertiser/AR02286603703211261953/creative/CR14460695607599169537",
+   "format": "IMAGE",
+   "product": "CUBA nicotine pouches",
+   "text": "CUBA. NEW. WEEKLY SALE",
+   "english": "Banner with CUBA cans",
+   "shown": [
+    {
+     "country": "DK",
+     "first_shown": "2026-09-21",
+     "last_shown": "2026-12-21",
+     "shown_min": 0,
+     "shown_max": 1000,
+     "counted_to": "2026-09-27"
+    }
+   ],
+   "other_countries": [
+    "CZ",
+    "DE",
+    "EE",
+    "ES",
+    "SE",
+    "SI",
+    "SK"
+   ]
+  },
+  {
+   "id": "CR01516053129693495297",
+   "advertiser": "Nicotinos World Distribution AB",
+   "advertiser_country": "SE",
+   "url": "https://adstransparency.google.com/advertiser/AR11044340056125865985/creative/CR01516053129693495297",
+   "format": "TEXT",
+   "product": "Nicotine pouches (Nicotinos shop)",
+   "text": "Køb De Bedste Nico Poser - 100% Tilfredsheds Garanti. Køb tre gange, og få adgang til VIP CLUB status – Få 5 % rabat på alle fremtidige køb. Køb Nico Poser Online",
+   "english": "Buy the best nico pouches, 100% satisfaction guarantee. Buy three times and get VIP CLUB status, 5% off all future purchases. Buy nico pouches online",
+   "shown": [
+    {
+     "country": "DK",
+     "first_shown": "2026-10-21",
+     "last_shown": "2026-12-25",
+     "shown_min": null,
+     "shown_max": null,
+     "counted_to": null
+    }
+   ],
+   "other_countries": []
+  },
+  {
+   "id": "CR04512143700301709313",
+   "advertiser": "Nicotinos World Distribution AB",
+   "advertiser_country": "SE",
+   "url": "https://adstransparency.google.com/advertiser/AR11044340056125865985/creative/CR04512143700301709313",
+   "format": "TEXT",
+   "product": "Nicotine pouches (Nicotinos shop)",
+   "text": "Tilmeld Dig Og Få 10% Rabat. Køb online, og benyt dig af mængde rabatter til at spare penge pr. dåse.",
+   "english": "Sign up and get 10% off. Buy online and use volume discounts to save money per can.",
+   "shown": [
+    {
+     "country": "DK",
+     "first_shown": "2026-10-22",
+     "last_shown": "2026-12-25",
+     "shown_min": null,
+     "shown_max": null,
+     "counted_to": null
+    }
+   ],
+   "other_countries": []
+  },
+  {
+   "id": "CR15824272682410573825",
+   "advertiser": "Nicotinos World Distribution AB",
+   "advertiser_country": "SE",
+   "url": "https://adstransparency.google.com/advertiser/AR11044340056125865985/creative/CR15824272682410573825",
+   "format": "TEXT",
+   "product": "Nicotine pouches (Nicotinos shop)",
+   "text": "Tilmeld Dig Og Få 10% Rabat. Køb online, og benyt dig af mængde rabatter til at spare penge pr. dåse.",
+   "english": "Sign up and get 10% off. Buy online and use volume discounts to save money per can.",
+   "shown": [
+    {
+     "country": "DK",
+     "first_shown": "2026-11-02",
+     "last_shown": "2026-12-25",
+     "shown_min": null,
+     "shown_max": null,
+     "counted_to": null
+    }
+   ],
+   "other_countries": []
+  },
+  {
+   "id": "CR00876616199641759745",
+   "advertiser": "Nicotinos World Distribution AB",
+   "advertiser_country": "SE",
+   "url": "https://adstransparency.google.com/advertiser/AR11044340056125865985/creative/CR00876616199641759745",
+   "format": "TEXT",
+   "product": "Nicotine pouches (Nicotinos shop)",
+   "text": "Kup woreczki online - Kup woreczki przez Internet. Kup Zyn nico pouches",
+   "english": "Buy pouches online, buy pouches over the internet. Buy Zyn nico pouches",
+   "shown": [
+    {
+     "country": "PL",
+     "first_shown": "2026-10-24",
+     "last_shown": "2026-12-25",
+     "shown_min": null,
+     "shown_max": null,
+     "counted_to": null
+    }
+   ],
+   "other_countries": []
+  },
+  {
+   "id": "CR06870547213613793281",
+   "advertiser": "Nicotinos World Distribution AB",
+   "advertiser_country": "SE",
+   "url": "https://adstransparency.google.com/advertiser/AR11044340056125865985/creative/CR06870547213613793281",
+   "format": "TEXT",
+   "product": "Nicotine pouches (Nicotinos shop)",
+   "text": "Kup woreczki online - Kup więcej, zapłać mniej",
+   "english": "Buy pouches online. Buy more, pay less",
+   "shown": [
+    {
+     "country": "PL",
+     "first_shown": "2026-10-21",
+     "last_shown": "2026-12-25",
+     "shown_min": null,
+     "shown_max": null,
+     "counted_to": null
+    }
+   ],
+   "other_countries": []
+  },
+  {
+   "id": "CR11282676132207394817",
+   "advertiser": "Nicotinos World Distribution AB",
+   "advertiser_country": "SE",
+   "url": "https://adstransparency.google.com/advertiser/AR11044340056125865985/creative/CR11282676132207394817",
+   "format": "TEXT",
+   "product": "Iceberg nicotine pouches",
+   "text": "Zobacz smaki Iceberg - Szeroki wybór smaków. Iceberg: Peppermint, Kiwi Strawberry, Ice Cool, Green Apple, Cola, Grape i inne smaki. Marki: Zyn, Zixs, Velo.",
+   "english": "See Iceberg flavours, a wide choice. Brands: Zyn, Zixs, Velo.",
+   "shown": [
+    {
+     "country": "PL",
+     "first_shown": "2026-11-19",
+     "last_shown": "2026-12-25",
+     "shown_min": null,
+     "shown_max": null,
+     "counted_to": null
+    }
+   ],
+   "other_countries": []
+  },
+  {
+   "id": "CR05448880740483727361",
+   "advertiser": "Nicotinos World Distribution AB",
+   "advertiser_country": "SE",
+   "url": "https://adstransparency.google.com/advertiser/AR11044340056125865985/creative/CR05448880740483727361",
+   "format": "TEXT",
+   "product": "Pablo nicotine pouches",
+   "text": "Saszetki Pablo w Nicotinos. Pablo Exclusive: Cola, Dark Cherry, Grape Ice, Kiwi, Bubblegum i inne smaki.",
+   "english": "Pablo pouches at Nicotinos. Cola, Dark Cherry, Grape Ice, Kiwi, Bubblegum and other flavours.",
+   "shown": [
+    {
+     "country": "PL",
+     "first_shown": "2026-11-02",
+     "last_shown": "2026-12-25",
+     "shown_min": null,
+     "shown_max": null,
+     "counted_to": null
+    }
+   ],
+   "other_countries": []
+  },
+  {
+   "id": "CR03358532114709479425",
+   "advertiser": "Nicotinos World Distribution AB",
+   "advertiser_country": "SE",
+   "url": "https://adstransparency.google.com/advertiser/AR11044340056125865985/creative/CR03358532114709479425",
+   "format": "TEXT",
+   "product": "77 nicotine pouches",
+   "text": "Saszetki 77 w Nicotinos. 77: Raspberry Ice, Grape Ice, Bubbly Blizz, Pink Punch, Peppermint i inne smaki.",
+   "english": "77 pouches at Nicotinos, and other flavours.",
+   "shown": [
+    {
+     "country": "PL",
+     "first_shown": "2026-11-19",
+     "last_shown": "2026-12-20",
+     "shown_min": null,
+     "shown_max": null,
+     "counted_to": null
+    }
+   ],
+   "other_countries": []
+  },
+  {
+   "id": "CR13706027797372207105",
+   "advertiser": "Nicotinos World Distribution AB",
+   "advertiser_country": "SE",
+   "url": "https://adstransparency.google.com/advertiser/AR11044340056125865985/creative/CR13706027797372207105",
+   "format": "TEXT",
+   "product": "Garant nicotine pouches",
+   "text": "Saszetki Garant w Nicotinos. Garant: Raspberry, Mango Lime, Ice Peach, Ice Cool, Ice Blueberry, Cola i inne smaki.",
+   "english": "Garant pouches at Nicotinos, and other flavours.",
+   "shown": [
+    {
+     "country": "PL",
+     "first_shown": "2026-11-19",
+     "last_shown": "2026-12-25",
+     "shown_min": null,
+     "shown_max": null,
+     "counted_to": null
+    }
+   ],
+   "other_countries": []
+  },
+  {
+   "id": "CR15981815493031886849",
+   "advertiser": "Nicopods UK Ltd",
+   "advertiser_country": "GB",
+   "url": "https://adstransparency.google.com/advertiser/AR09442455707283619841/creative/CR15981815493031886849",
+   "format": "TEXT",
+   "product": "Nicotine pouches (Nicopods UK shop)",
+   "text": "Nicotine Pouches. Nicopods UK - Nicotine Pouches are a less harmful new and modern way of using nicotine.",
+   "english": "",
+   "shown": [
+    {
+     "country": "NL",
+     "first_shown": "2024-09-09",
+     "last_shown": "2026-12-21",
+     "shown_min": 1000,
+     "shown_max": 2000,
+     "counted_to": "2026-09-27"
+    }
+   ],
+   "other_countries": [
+    "BE",
+    "DE",
+    "FR",
+    "IE",
+    "NO",
+    "SE"
+   ]
+  },
+  {
+   "id": "CR14834237365827928065",
+   "advertiser": "Nicopods UK Ltd",
+   "advertiser_country": "GB",
+   "url": "https://adstransparency.google.com/advertiser/AR09442455707283619841/creative/CR14834237365827928065",
+   "format": "TEXT",
+   "product": "Nicotine pouches (Nicopods UK shop)",
+   "text": "Nicotine Pouches. Nicopods UK - Nicotine Pouches are a less harmful new and modern way of using nicotine.",
+   "english": "",
+   "shown": [
+    {
+     "country": "NL",
+     "first_shown": "2026-10-18",
+     "last_shown": "2026-12-20",
+     "shown_min": null,
+     "shown_max": null,
+     "counted_to": null
+    }
+   ],
+   "other_countries": [
+    "BE",
+    "DE",
+    "FR",
+    "IE",
+    "NO",
+    "SE"
+   ]
+  },
+  {
+   "id": "CR07485049247172132865",
+   "advertiser": "Snusbolaget Norden AB",
+   "advertiser_country": "SE",
+   "url": "https://adstransparency.google.com/advertiser/AR12829679208552726529/creative/CR07485049247172132865",
+   "format": "IMAGE",
+   "product": "Nicotine pouches: Velo, Killa, Cuba and others",
+   "text": "JETZT KAUFEN. Top-Marken, starke Preise und diskrete Lieferung direkt zu Ihnen. Nikotinbeutel x Haypp",
+   "english": "BUY NOW. Top brands, strong prices and discreet delivery direct to you. Nicotine pouches x Haypp",
+   "shown": [
+    {
+     "country": "DE",
+     "first_shown": "2026-04-01",
+     "last_shown": "2026-12-25",
+     "shown_min": 10000000,
+     "shown_max": null,
+     "counted_to": "2026-09-27"
+    }
+   ],
+   "other_countries": [
+    "SE"
+   ]
+  },
+  {
+   "id": "CR09698436522629398529",
+   "advertiser": "Snusbolaget Norden AB",
+   "advertiser_country": "SE",
+   "url": "https://adstransparency.google.com/advertiser/AR12829679208552726529/creative/CR09698436522629398529",
+   "format": "IMAGE",
+   "product": "Nicotine pouches: Velo, Killa, Cuba and others",
+   "text": "JETZT KAUFEN. Premium-Pouches führender Marken. Nikotinbeutel x Haypp",
+   "english": "BUY NOW. Premium pouches from leading brands. Nicotine pouches x Haypp",
+   "shown": [
+    {
+     "country": "DE",
+     "first_shown": "2026-03-26",
+     "last_shown": "2026-12-26",
+     "shown_min": 10000000,
+     "shown_max": null,
+     "counted_to": "2026-09-27"
+    }
+   ],
+   "other_countries": [
+    "AT",
+    "CZ",
+    "GR"
+   ]
+  },
+  {
+   "id": "CR07868618001690394625",
+   "advertiser": "Snusbolaget Norden AB",
+   "advertiser_country": "SE",
+   "url": "https://adstransparency.google.com/advertiser/AR12829679208552726529/creative/CR07868618001690394625",
+   "format": "IMAGE",
+   "product": "Nicotine pouches: Velo, Killa, Cuba and others",
+   "text": "Ihre Top-Marken mit gratis Versand. Nikotinbeutel x Haypp. Jetzt einkaufen",
+   "english": "Your top brands with free shipping. Nicotine pouches x Haypp. Shop now",
+   "shown": [
+    {
+     "country": "DE",
+     "first_shown": "2026-04-13",
+     "last_shown": "2026-12-25",
+     "shown_min": 10000000,
+     "shown_max": null,
+     "counted_to": "2026-09-27"
+    }
+   ],
+   "other_countries": [
+    "AT",
+    "CZ",
+    "GR",
+    "HR",
+    "RO"
+   ]
+  },
+  {
+   "id": "CR12455204368678912001",
+   "advertiser": "Snusbolaget Norden AB",
+   "advertiser_country": "SE",
+   "url": "https://adstransparency.google.com/advertiser/AR12829679208552726529/creative/CR12455204368678912001",
+   "format": "IMAGE",
+   "product": "Nicotine pouches: Velo, Killa, Cuba and others",
+   "text": "Nikotinbeutel kaufen. JETZT KAUFEN. Top-Marken, starke Preise und diskrete Lieferung direkt zu Ihnen.",
+   "english": "Buy nicotine pouches. BUY NOW. Top brands, strong prices and discreet delivery direct to you.",
+   "shown": [
+    {
+     "country": "DE",
+     "first_shown": "2026-04-13",
+     "last_shown": "2026-12-25",
+     "shown_min": 9000000,
+     "shown_max": 10000000,
+     "counted_to": "2026-09-27"
+    }
+   ],
+   "other_countries": []
+  }
+ ]
+}
