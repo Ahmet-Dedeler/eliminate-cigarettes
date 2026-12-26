@@ -48,6 +48,8 @@ Laws and links for each country, including Turkey: [law.md](law.md).
 | Finland | LVV | kirjaamo@lvv.fi | |
 | Norway | Helsedirektoratet | postmottak@helsedir.no | General address |
 | Poland | Trade Inspection (Inspekcja Handlowa) | [ih_warszawa@wiih.org.pl](mailto:ih_warszawa@wiih.org.pl) for Warsaw; each region has its own | Art. 11j of the tobacco act gives it the checks no other body has |
+| Poland | Customs and tax (KAS) | powiadomKAS@mf.gov.pl, phone 800 060 000 | Tips from anyone. For shops selling vapes online. Open the official page to confirm the address first |
+| Poland | UKE, digital regulator | [Form](https://pue.uke.gov.pl/#/ComplaintForm), in Polish | For complaints about the platform itself under the EU Digital Services Act. Only people or groups in Poland can file |
 | France | CNCT | [Form](https://cnct.fr/signalement/nouveau/), cnct@cnct.fr | Trusted flagger for tobacco since May 2026. Only ads shown in France |
 | Germany | Pro Rauchfrei | [Form](https://pro-rauchfrei.de/wir-helfen/beschwerdeformular/), vorstand@pro-rauchfrei.de | Sues advertisers. Not anonymous. Strongest on vapes and tobacco |
 | Austria | Not found yet | | |
