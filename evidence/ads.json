@@ -336,6 +336,357 @@
    "other_countries": []
   },
   {
+   "id": "CR04649075641474351105",
+   "advertiser": "Nikotabako sp. z o.o.",
+   "advertiser_country": "PL",
+   "url": "https://adstransparency.google.com/advertiser/AR02286603703211261953/creative/CR04649075641474351105",
+   "format": "TEXT",
+   "product": "CUBA nicotine pouches",
+   "text": "Nicotine Pouches | Nicotobacco – Buy Cuba Black, White, Ninja. Discover Nicotobacco nicotine pouches: Cuba Black, Cuba White, Cuba Ninja & Baron.",
+   "english": "",
+   "shown": [
+    {
+     "country": "DK",
+     "first_shown": "2026-12-04",
+     "last_shown": "2026-12-16",
+     "shown_min": null,
+     "shown_max": null,
+     "counted_to": null
+    }
+   ],
+   "other_countries": []
+  },
+  {
+   "id": "CR01522458059803197441",
+   "advertiser": "Nikotabako sp. z o.o.",
+   "advertiser_country": "PL",
+   "url": "https://adstransparency.google.com/advertiser/AR02286603703211261953/creative/CR01522458059803197441",
+   "format": "IMAGE",
+   "product": "CUBA nicotine pouches",
+   "text": "WEEKLY SALE",
+   "english": "Banner with a pile of CUBA cans",
+   "shown": [
+    {
+     "country": "DK",
+     "first_shown": "2026-10-05",
+     "last_shown": "2026-12-23",
+     "shown_min": null,
+     "shown_max": null,
+     "counted_to": null
+    }
+   ],
+   "other_countries": [
+    "AT",
+    "BG",
+    "CZ",
+    "DE",
+    "EE",
+    "ES",
+    "SE",
+    "SI",
+    "SK"
+   ]
+  },
+  {
+   "id": "CR02378095809515225089",
+   "advertiser": "Nikotabako sp. z o.o.",
+   "advertiser_country": "PL",
+   "url": "https://adstransparency.google.com/advertiser/AR02286603703211261953/creative/CR02378095809515225089",
+   "format": "IMAGE",
+   "product": "CUBA nicotine pouches",
+   "text": "DON'T MISS WEEKLY SALE",
+   "english": "Banner with a pile of CUBA cans",
+   "shown": [
+    {
+     "country": "DK",
+     "first_shown": "2026-10-03",
+     "last_shown": "2026-12-23",
+     "shown_min": null,
+     "shown_max": null,
+     "counted_to": null
+    }
+   ],
+   "other_countries": [
+    "AT",
+    "BG",
+    "CZ",
+    "DE",
+    "EE",
+    "ES",
+    "IT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ]
+  },
+  {
+   "id": "CR03386285059504865281",
+   "advertiser": "Royal nicotine Lidköping AB",
+   "advertiser_country": "SE",
+   "url": "https://adstransparency.google.com/advertiser/AR18341410387322208257/creative/CR03386285059504865281",
+   "format": "IMAGE",
+   "product": "VELO nicotine pouches",
+   "text": "VELO Freezing Peppermint MAX",
+   "english": "Shopping-style ad with a picture of the can, which reads \"NICOTINE POUCHES\". Seller \"Royal Nicotine\"",
+   "shown": [
+    {
+     "country": "DK",
+     "first_shown": "2026-07-14",
+     "last_shown": "2026-12-22",
+     "shown_min": 2000,
+     "shown_max": 3000,
+     "counted_to": "2026-09-27"
+    }
+   ],
+   "other_countries": [
+    "DE",
+    "SE"
+   ]
+  },
+  {
+   "id": "CR12551580995259727873",
+   "advertiser": "Royal nicotine Lidköping AB",
+   "advertiser_country": "SE",
+   "url": "https://adstransparency.google.com/advertiser/AR18341410387322208257/creative/CR12551580995259727873",
+   "format": "IMAGE",
+   "product": "HELWIT nicotine pouches",
+   "text": "HELWIT Strawberry…",
+   "english": "Shopping-style ad with a picture of the can, which reads \"NICOTINE 3/4\". Seller \"Royal Nicotine\"",
+   "shown": [
+    {
+     "country": "DK",
+     "first_shown": "2026-11-03",
+     "last_shown": "2026-12-24",
+     "shown_min": null,
+     "shown_max": null,
+     "counted_to": null
+    }
+   ],
+   "other_countries": []
+  },
+  {
+   "id": "CR06997769779918405633",
+   "advertiser": "Royal nicotine Lidköping AB",
+   "advertiser_country": "SE",
+   "url": "https://adstransparency.google.com/advertiser/AR18341410387322208257/creative/CR06997769779918405633",
+   "format": "TEXT",
+   "product": "VELO, ZYN and other nicotine pouches",
+   "text": "VELO, ZYN & flere - Hurtig levering i Danmark - Køb nikotinposer… Alderskontrol ved levering. Salg kun til myndige personer over 18 år.",
+   "english": "VELO, ZYN & more - Fast delivery in Denmark - Buy nicotine pouches… Age check on delivery. Sold only to adults over 18.",
+   "shown": [
+    {
+     "country": "DK",
+     "first_shown": "2026-09-29",
+     "last_shown": "2026-12-24",
+     "shown_min": null,
+     "shown_max": null,
+     "counted_to": null
+    }
+   ],
+   "other_countries": []
+  },
+  {
+   "id": "CR13466695314647810049",
+   "advertiser": "Nikotabako sp. z o.o.",
+   "advertiser_country": "PL",
+   "url": "https://adstransparency.google.com/advertiser/AR02286603703211261953/creative/CR13466695314647810049",
+   "format": "IMAGE",
+   "product": "CUBA nicotine pouches",
+   "text": "CUBA 2026 EDITION. NEW WEEKLY SALE",
+   "english": "Banner with CUBA cans, one of which reads \"NICOTINE POUCHES\"",
+   "shown": [
+    {
+     "country": "DK",
+     "first_shown": "2026-09-17",
+     "last_shown": "2026-12-25",
+     "shown_min": 0,
+     "shown_max": 1000,
+     "counted_to": "2026-09-27"
+    }
+   ],
+   "other_countries": [
+    "BG",
+    "CZ",
+    "DE",
+    "EE",
+    "ES",
+    "IT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ]
+  },
+  {
+   "id": "CR14082315070495260673",
+   "advertiser": "Nikotabako sp. z o.o.",
+   "advertiser_country": "PL",
+   "url": "https://adstransparency.google.com/advertiser/AR02286603703211261953/creative/CR14082315070495260673",
+   "format": "IMAGE",
+   "product": "CUBA nicotine pouches",
+   "text": "CUBA 2026 EDITION. NEW WEEKLY SALE",
+   "english": "Banner with CUBA cans",
+   "shown": [
+    {
+     "country": "DK",
+     "first_shown": "2026-09-08",
+     "last_shown": "2026-12-23",
+     "shown_min": 0,
+     "shown_max": 1000,
+     "counted_to": "2026-09-27"
+    },
+    {
+     "country": "PL",
+     "first_shown": "2026-09-08",
+     "last_shown": "2026-12-22",
+     "shown_min": 0,
+     "shown_max": 1000,
+     "counted_to": "2026-09-27"
+    }
+   ],
+   "other_countries": [
+    "AT",
+    "BG",
+    "CZ",
+    "DE",
+    "EE",
+    "ES",
+    "IT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ]
+  },
+  {
+   "id": "CR09848294906613727233",
+   "advertiser": "Nikotabako sp. z o.o.",
+   "advertiser_country": "PL",
+   "url": "https://adstransparency.google.com/advertiser/AR02286603703211261953/creative/CR09848294906613727233",
+   "format": "IMAGE",
+   "product": "CUBA nicotine pouches",
+   "text": "CUBA 2026 EDITION. NEW WEEKLY SALE",
+   "english": "Banner with CUBA cans",
+   "shown": [
+    {
+     "country": "DK",
+     "first_shown": "2026-09-20",
+     "last_shown": "2026-12-24",
+     "shown_min": 0,
+     "shown_max": 1000,
+     "counted_to": "2026-09-27"
+    }
+   ],
+   "other_countries": [
+    "AT",
+    "BG",
+    "CZ",
+    "DE",
+    "EE",
+    "ES",
+    "HR",
+    "IT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ]
+  },
+  {
+   "id": "CR01459647908310679553",
+   "advertiser": "Nikotabako sp. z o.o.",
+   "advertiser_country": "PL",
+   "url": "https://adstransparency.google.com/advertiser/AR02286603703211261953/creative/CR01459647908310679553",
+   "format": "IMAGE",
+   "product": "CUBA nicotine pouches",
+   "text": "CUBA 2026 EDITION. NEW WEEKLY SALE",
+   "english": "Banner with CUBA cans",
+   "shown": [
+    {
+     "country": "DK",
+     "first_shown": "2026-09-20",
+     "last_shown": "2026-12-23",
+     "shown_min": 0,
+     "shown_max": 1000,
+     "counted_to": "2026-09-27"
+    }
+   ],
+   "other_countries": [
+    "BG",
+    "CZ",
+    "DE",
+    "EE",
+    "ES",
+    "IT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ]
+  },
+  {
+   "id": "CR09979659608098078721",
+   "advertiser": "Nikotabako sp. z o.o.",
+   "advertiser_country": "PL",
+   "url": "https://adstransparency.google.com/advertiser/AR02286603703211261953/creative/CR09979659608098078721",
+   "format": "IMAGE",
+   "product": "CUBA nicotine pouches",
+   "text": "DON'T MISS WEEKLY SALE",
+   "english": "Banner with a pile of CUBA cans",
+   "shown": [
+    {
+     "country": "DK",
+     "first_shown": "2026-10-10",
+     "last_shown": "2026-12-24",
+     "shown_min": null,
+     "shown_max": null,
+     "counted_to": null
+    }
+   ],
+   "other_countries": [
+    "AT",
+    "BG",
+    "CZ",
+    "DE",
+    "EE",
+    "ES",
+    "IT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ]
+  },
+  {
+   "id": "CR12372625444795580417",
+   "advertiser": "Nikotabako sp. z o.o.",
+   "advertiser_country": "PL",
+   "url": "https://adstransparency.google.com/advertiser/AR02286603703211261953/creative/CR12372625444795580417",
+   "format": "IMAGE",
+   "product": "CUBA nicotine pouches",
+   "text": "WEEKLY SALE",
+   "english": "Banner with a pile of CUBA cans",
+   "shown": [
+    {
+     "country": "DK",
+     "first_shown": "2026-10-05",
+     "last_shown": "2026-12-25",
+     "shown_min": null,
+     "shown_max": null,
+     "counted_to": null
+    }
+   ],
+   "other_countries": [
+    "AT",
+    "BG",
+    "CZ",
+    "SE",
+    "SI",
+    "SK"
+   ]
+  },
+  {
    "id": "CR00876616199641759745",
    "advertiser": "Nicotinos World Distribution AB",
    "advertiser_country": "SE",

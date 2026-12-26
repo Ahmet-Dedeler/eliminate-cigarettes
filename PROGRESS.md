@@ -12,7 +12,16 @@ Older notes had wrong companies, wrong totals and an invalid experiment. They ar
 - British American Tobacco Sweden's ads all stopped by 20 September 2026. British American Tobacco Austria's stopped on 30 June 2026. We don't know why.
 - Still running in December: Nikotabako (CUBA pouches), Nicotinos, Haypp (Snusbolaget Norden AB), Nicopods UK, Skruf, Swedish Match, British American Tobacco Czech Republic.
 
-**Checked by eye:** 23 ads, listed in `evidence/ads.json` with screenshots. 11 ran in Denmark, 8 in Poland (two of them the same ads as in Denmark), 2 in the Netherlands and 4 in Germany.
+**Google ads checked by eye:** 35, listed in `evidence/ads.json` with screenshots. 23 ran in Denmark, 9 in Poland (three of them the same ads as in Denmark), 2 in the Netherlands and 4 in Germany.
+
+**Vape ads on Facebook and Instagram in Poland.** This is the biggest thing found so far.
+- 88 running ads from 11 pages, each with one real vape version and three harmless ones showing an oil diffuser. Up to 290,126 accounts reached by a single ad, against 0 to 1,000 showings for most of the Google ads.
+- 18 more running vape ads: Best VAPE and Air Lab1 (Poland, no decoys), and decoy ads aimed at Czechia, Germany, Bulgaria, Belgium and Luxembourg.
+- We don't know if it is one group or several using the same kit.
+- The payer named on most of them is a well-known company that we have no reason to connect to them. Never write it as if it were involved.
+- One ad (1696769932095930) was left out because its vape picture doesn't load.
+- Meta also runs vape ads from single shops in the Netherlands, Hungary and France. Not written up yet.
+- SnusLab was left out: its videos say they show only caffeine pouches.
 
 **Ruled out after opening the ad:** Velo Marketing (Cisco), Philip Morris Polska (recruitment), Japan Tobacco (phone-use app), Vapezone.cz (jewellery), ESHISHA (hot tubs), Essex E-Liquid (fragrance oils), Vape Laboratory (key rings), WoV Video & Vaping (candy, shaving oil), Zigarre.de (grills), zigarrenversand.ch (lighters), Hookah Poland (restaurant), Karol Snuszka (car repair), LCKD, Global Snus and Pouches Denmark (caffeine or energy pouches).
 
@@ -22,11 +31,15 @@ Older notes had wrong companies, wrong totals and an invalid experiment. They ar
 - Skruf's ZONE ads in Denmark and Finland: Swedish text and small numbers, probably meant for Sweden.
 - Tabakwaren Vorfeld and Karlbergs: Google doesn't show us these ads from Turkey.
 
-**Reported to Google:** the 19 ads from Denmark, Poland and the Netherlands. The reason given is Google's own rule that ads must follow the law where they are shown. Five of them were sent twice by mistake because of a script error.
+**Reported to Google:** the 31 ads from Denmark, Poland and the Netherlands. The reason given is Google's own rule that ads must follow the law where they are shown. Five of them were sent twice by mistake because of a script error.
+
+**Reported to Meta:** in progress, one report per ad, using "Selling or promoting restricted items" and then "Tobacco".
+
+**TikTok:** not checked. Its library asks for a CAPTCHA.
 
 **The July experiment is closed as invalid.** The reported ads were pouches, which the policy we cited doesn't mention.
 
 ## Next
 - Look at the reported ads again in one to two weeks and add the results to the site.
 - Regulators and health groups: see `docs/where-to-report.md`.
-- Meta and TikTok name pouches in their ad rules, so reports there have a simpler basis.
+- Look at the Facebook ads again too: which are gone, and which pages came back under new names.

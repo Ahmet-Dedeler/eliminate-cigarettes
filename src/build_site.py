@@ -17,6 +17,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCE = ROOT / "evidence" / "ads.json"
+META = ROOT / "evidence" / "meta-ads.json"
 IMAGES = ROOT / "docs" / "ads"
 OUT = ROOT / "docs" / "index.html"
 
@@ -112,8 +113,9 @@ def section(code: str, ads: list[dict]) -> str:
 <div class=grid>{''.join(card(a, code) for a in mine)}</div></section>"""
 
 
-def build(data: dict) -> str:
+def build(data: dict, meta: dict) -> str:
     ads = data["ads"]
+    core = [a for a in meta["ads"] if a["decoy_versions"] and a["reach_by_country"].get("Poland")]
     missing = [a["id"] for a in ads if not all((IMAGES / sub / f"{a['id']}.jpg").exists() for sub in ("", "thumb"))]
     if missing:
         raise SystemExit(f"No saved picture for: {', '.join(missing)}")
@@ -122,8 +124,8 @@ def build(data: dict) -> str:
     sections = "".join(section(code, ads) for code in COUNTRIES)
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Google runs nicotine pouch ads in countries that ban them</title>
-<meta name="description" content="{len(banned)} nicotine pouch ads shown on Google in December 2026 in Denmark, Poland and the Netherlands, each one opened and checked.">
+<title>Vape and nicotine pouch ads running in countries that ban them</title>
+<meta name="description" content="Vape ads on Facebook and Instagram in Poland and nicotine pouch ads on Google in Denmark, Poland and the Netherlands, each one opened and checked.">
 <style>
 :root{{color-scheme:light dark;--line:color-mix(in srgb,currentColor 18%,transparent)}}
 body{{font:17px/1.6 system-ui,sans-serif;max-width:64rem;margin:0 auto;padding:2.5rem 1rem 4rem}}
@@ -136,8 +138,12 @@ article img{{width:100%;height:12rem;object-fit:contain;background:#1b1b1c;borde
 article p{{margin:.35rem 0;font-size:.92rem;line-height:1.45}}.who,.en,.meta{{opacity:.78}}.en{{font-style:italic}}
 </style></head><body>
 <header>
-<h1>Google runs nicotine pouch ads in countries that ban them</h1>
-<p>Denmark, Poland and the Netherlands ban advertising nicotine pouches. In December 2026 Google's own public ad archive still showed pouch ads running there. We opened {len(banned)} of them, and each one is below with a screenshot, its dates and the law. (Two ran in both Denmark and Poland.)</p>
+<h1>Vape and nicotine pouch ads keep running in countries that ban them</h1>
+<p>We look through the public ad archives of Google and Meta, open the ads ourselves, and check them against the law of each country. These are the two things we found in December 2026.</p>
+<h2><a href="poland.html">Facebook and Instagram: hidden vape ads in Poland</a></h2>
+<p>{len(core)} running vape ads from {len({a['page'] for a in core})} Facebook pages, each one hidden among harmless versions that show an oil diffuser. The biggest had reached {max(a['reach'] for a in core):,} accounts. <a href="poland.html">See the ads and the evidence</a>.</p>
+<h2>Google: nicotine pouch ads in Denmark, Poland and the Netherlands</h2>
+<p>Denmark, Poland and the Netherlands ban advertising nicotine pouches. In December 2026 Google's own public ad archive still showed pouch ads running there. We opened {len(banned)} of them, and each one is below with a screenshot, its dates and the law. (Three ran in both Denmark and Poland.)</p>
 <ul>
 <li><strong>Google's ad policy never mentions pouches.</strong> Its <a href="https://support.google.com/adspolicy/answer/16489929">tobacco rule for ads</a> names cigarettes, snus and e-cigarettes, but the words “nicotine” and “pouch” aren't in it. Its <a href="https://support.google.com/googleplay/android-developer/answer/9878810">app store rule</a> already bans apps that sell “products containing nicotine (such as e-cigarettes, vape pens and nicotine pouches)”.</li>
 <li><strong>Google does tell advertisers to obey local law.</strong> Its <a href="https://support.google.com/adspolicy/answer/6023676">legal requirements policy</a> says ads must comply with the law “of any area your ads target”.</li>
@@ -172,7 +178,7 @@ article p{{margin:.35rem 0;font-size:.92rem;line-height:1.45}}.who,.en,.meta{{op
 
 
 def main() -> None:
-    OUT.write_text(build(json.loads(SOURCE.read_text())), encoding="utf-8")
+    OUT.write_text(build(json.loads(SOURCE.read_text()), json.loads(META.read_text())), encoding="utf-8")
     print(f"wrote {OUT.relative_to(ROOT)}")
 
 
