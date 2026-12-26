@@ -36,6 +36,8 @@ Older notes had wrong companies, wrong totals and an invalid experiment. They ar
 
 **Reported to Meta:** 54 ads confirmed and 1 sent without a confirmation, all on 27 December. 45 are among the 87 hidden ads, the rest are other vape shops. We stopped there on purpose: they came from one personal account, and many quick reports can get it limited. **Don't send reports in bulk.** Reason given: "Selling or promoting restricted items" and then "Tobacco".
 
+**Reported to the companies the shops use:** InPost, Stripe, Hostinger and Netlify, one message each on 27 December. InPost sent an automatic receipt, no real answers yet. Don't write to them again before they reply or a normal waiting time has passed.
+
 **Going too fast:** opening about 200 library pages at once got us refused (HTTP 403) on 27 December. `src/meta_status.py` now opens one every few seconds and stops if refused.
 
 **TikTok:** not checked. Its library asks for a CAPTCHA.
