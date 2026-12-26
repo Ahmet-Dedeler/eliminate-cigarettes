@@ -108,10 +108,10 @@ def build(data: dict, removed: list[dict]) -> str:
 <ul>
 <li>The shops behind Easy Vape and KV give the same WhatsApp number in their terms.</li>
 <li>The shops behind Easy Vape, KV, Dymek Store and Daily Dose of Vibes use the same private ad tracker. Its login page is in Russian.</li>
-<li>Easy Vape also has Czech, Slovak and German versions of its shop, all with the same Telegram contact.</li>
+<li>Easy Vape also has Czech, Slovak and German versions of its shop, all with the same Polish phone number, email and Telegram contact.</li>
 <li>Five other pages lead to copies of one small web page that sends people to Telegram: Yutegabena, Crown Fortune, There's More To Orlando, Rhrhht and Lucky Quest.</li>
 </ul>
-<p>The shops also sell what the law doesn't allow at all. Five of them list 30 ml bottles marked 50 mg or 70 mg. We don't know who owns the shops, and we leave out their addresses so this page doesn't advertise them.</p>
+<p>The shops also sell what the law doesn't allow at all. Five of them list 30 ml bottles marked 50 mg or 70 mg, and so do the Czech, Slovak and German versions. All four countries limit nicotine refills to 10 ml and 20 mg/ml. We don't know who owns the shops, and we leave out their addresses so this page doesn't advertise them.</p>
 </div>
 {table(core, removed)}
 <div class=text>
