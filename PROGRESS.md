@@ -38,6 +38,8 @@ Older notes had wrong companies, wrong totals and an invalid experiment. They ar
 
 **Reported to the companies the shops use:** InPost, Stripe, Hostinger and Netlify, one message each on 27 December. InPost sent an automatic receipt, no real answers yet. Don't write to them again before they reply or a normal waiting time has passed.
 
+**Polish letters:** sent on 27 December, one each, to customs (KAS), the trade inspectorate in Warsaw, and a Polish coalition that can file the prepared complaint about Meta. Letters for Denmark, Germany, the Netherlands and two EU-wide or international groups wait for the search of other EU countries, so each gets one complete message.
+
 **Going too fast:** opening about 200 library pages at once got us refused (HTTP 403) on 27 December. `src/meta_status.py` now opens one every few seconds and stops if refused.
 
 **TikTok:** not checked. Its library asks for a CAPTCHA.
