@@ -103,7 +103,15 @@ def build(data: dict, removed: list[dict]) -> str:
 </ul>
 <p>The law is the <a href="https://api.sejm.gov.pl/eli/acts/DU/2026/1214/text.pdf">Act of 9 November 1995, Dz.U. 2026 poz. 1214</a>.</p>
 <h2>The pages</h2>
-<p>They use the same diffuser pictures, and many share the same sales text and take orders through Telegram. That suggests one group or one shared toolkit. Some pages had a different name before, so they may have been taken over from their owners.</p>
+<p>They use the same diffuser pictures, and many share the same sales text and take orders through Telegram. Some pages had a different name before, so they may have been taken over from their owners.</p>
+<p><strong>Several of the shops appear to be run together.</strong> We compared the public pages of the shops the ads lead to:</p>
+<ul>
+<li>The shops behind Easy Vape and KV give the same WhatsApp number in their terms.</li>
+<li>The shops behind Easy Vape, KV, Dymek Store and Daily Dose of Vibes use the same private ad tracker. Its login page is in Russian.</li>
+<li>Easy Vape also has Czech, Slovak and German versions of its shop, all with the same Telegram contact.</li>
+<li>Five other pages lead to copies of one small web page that sends people to Telegram: Yutegabena, Crown Fortune, There's More To Orlando, Rhrhht and Lucky Quest.</li>
+</ul>
+<p>The shops also sell what the law doesn't allow at all. Five of them list 30 ml bottles marked 50 mg or 70 mg. We don't know who owns the shops, and we leave out their addresses so this page doesn't advertise them.</p>
 </div>
 {table(core, removed)}
 <div class=text>
@@ -127,7 +135,7 @@ def build(data: dict, removed: list[dict]) -> str:
 <li>Reach is Meta's own estimate of how many EU accounts saw an ad at least once.</li>
 <li>“Already removed” counts ads marked “This content was removed because it didn't follow our Advertising Standards”. Meta hides what those ads showed and doesn't say which rule they broke. The <a href="https://github.com/Ahmet-Dedeler/eliminate-cigarettes/blob/main/evidence/meta-removed.json">full list</a> covers the ads the library loaded for us, so the real number may be higher.</li>
 <li>This isn't every such ad. Meta's search shows many more that have already ended.</li>
-<li>We are reporting the ads to Meta. Results will be added here.</li>
+<li>We reported 45 of these 87 ads to Meta on 27 December 2026, some from every page. Results will be added here.</li>
 </ul>
 <p>The data is in <a href="https://github.com/Ahmet-Dedeler/eliminate-cigarettes/blob/main/evidence/meta-ads.json">evidence/meta-ads.json</a>. Shop addresses are left out so this page doesn't advertise them. Regulators and journalists can ask for them at nicotine-ad-evidence@agentmail.to.</p>
 <p>A project by Ahmet Dedeler. Free to reuse with a link.</p>
