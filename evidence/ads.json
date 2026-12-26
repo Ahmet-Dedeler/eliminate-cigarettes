@@ -141,6 +141,14 @@
      "shown_min": null,
      "shown_max": null,
      "counted_to": null
+    },
+    {
+     "country": "PL",
+     "first_shown": "2026-10-02",
+     "last_shown": "2026-12-25",
+     "shown_min": null,
+     "shown_max": null,
+     "counted_to": null
     }
    ],
    "other_countries": [
@@ -153,7 +161,6 @@
     "HR",
     "HU",
     "IT",
-    "PL",
     "RO",
     "SE",
     "SI",
@@ -177,6 +184,14 @@
      "shown_min": null,
      "shown_max": null,
      "counted_to": null
+    },
+    {
+     "country": "PL",
+     "first_shown": "2026-10-02",
+     "last_shown": "2026-12-25",
+     "shown_min": null,
+     "shown_max": null,
+     "counted_to": null
     }
    ],
    "other_countries": [
@@ -189,7 +204,6 @@
     "HR",
     "HU",
     "IT",
-    "PL",
     "RO",
     "SE",
     "SI",

@@ -92,7 +92,7 @@ def card(ad: dict, code: str) -> str:
     else:
         dates = f"Shown {day(row['first_shown'])} to {day(row['last_shown'])}"
     english = f"<p class=en>{escape(ad['english'])}</p>" if ad["english"] else ""
-    return f"""<article id="{ad['id']}">
+    return f"""<article id="{ad['id'] if code == ad['shown'][0]['country'] else ad['id'] + '-' + code}">
 <a href="ads/{ad['id']}.jpg"><img src="ads/thumb/{ad['id']}.jpg" alt="The ad as shown in Google's archive" loading="lazy"></a>
 <h3>{escape(ad['product'])}</h3>
 <p class=who>{escape(ad['advertiser'])} ({escape(ad['advertiser_country'])})</p>
@@ -137,13 +137,13 @@ article p{{margin:.35rem 0;font-size:.92rem;line-height:1.45}}.who,.en,.meta{{op
 </style></head><body>
 <header>
 <h1>Google runs nicotine pouch ads in countries that ban them</h1>
-<p>Denmark, Poland and the Netherlands ban advertising nicotine pouches. In December 2026 Google's own public ad archive still showed pouch ads running there. We opened {len(banned)} of them, and each one is below with a screenshot, its dates and the law.</p>
+<p>Denmark, Poland and the Netherlands ban advertising nicotine pouches. In December 2026 Google's own public ad archive still showed pouch ads running there. We opened {len(banned)} of them, and each one is below with a screenshot, its dates and the law. (Two ran in both Denmark and Poland.)</p>
 <ul>
 <li><strong>Google's ad policy never mentions pouches.</strong> Its <a href="https://support.google.com/adspolicy/answer/16489929">tobacco rule for ads</a> names cigarettes, snus and e-cigarettes, but the words “nicotine” and “pouch” aren't in it. Its <a href="https://support.google.com/googleplay/android-developer/answer/9878810">app store rule</a> already bans apps that sell “products containing nicotine (such as e-cigarettes, vape pens and nicotine pouches)”.</li>
 <li><strong>Google does tell advertisers to obey local law.</strong> Its <a href="https://support.google.com/adspolicy/answer/6023676">legal requirements policy</a> says ads must comply with the law “of any area your ads target”.</li>
 <li><strong>In Germany the numbers are much bigger.</strong> Four ads from one shop, Haypp, were shown at least {sum(german) // 1_000_000} million times in 2026. The law there is less clear, so they are listed separately.</li>
 </ul>
-<p>We reported all {len(banned)} ads to Google on 27 December 2026 (Istanbul time). Results will be added here.</p>
+<p>We reported all {len(banned)} ads to Google, and the Dutch ones to the Dutch regulator (NVWA), on 27 December 2026 (Istanbul time). Results will be added here.</p>
 </header>
 {sections}
 <div class=text>
