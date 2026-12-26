@@ -1,5 +1,13 @@
 # Progress
 
+> **26 December 2026: read this first.** Much of what follows is wrong and kept only
+> as history. Velo Marketing Limited is a Cisco marketing agency, not BAT, so the
+> whole Turkey section is void. Skruf is Imperial Brands. "Snus" was assigned by
+> company name; ads opened since are mostly tobacco-free pouches, including at least
+> three of the ads reported to Google (ZONE, Pablo, KLINT). The experiment is closed
+> as invalid. Ads leave the archive about a year after they were last shown, so
+> "withdrawn" never meant removed. Public site replaced with a correction.
+
 Live: https://ahmet-dedeler.github.io/eliminate-cigarettes/
 Repo: https://github.com/Ahmet-Dedeler/eliminate-cigarettes
 Outreach inbox: nicotine-ad-evidence@agentmail.to

@@ -70,9 +70,9 @@ POLICY = {
 
 # Corporate families, so subsidiaries roll up to the parent that controls them.
 FAMILIES = {
-    "British American Tobacco": ["british american tobacco", "velo marketing", "skruf snus"],
+    "British American Tobacco": ["british american tobacco"],
     "Japan Tobacco": ["japan tobacco"],
-    "Imperial Brands": ["imperial tobacco"],
+    "Imperial Brands": ["imperial tobacco", "skruf snus"],
     "Philip Morris International": ["philip morris international"],
 }
 

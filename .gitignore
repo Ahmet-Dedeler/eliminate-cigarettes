@@ -4,3 +4,6 @@ data/regions.json
 *.pdf
 __pycache__/
 .DS_Store
+
+# drafts, contacts, receipts, personal details: never public
+private/

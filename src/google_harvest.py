@@ -41,7 +41,6 @@ CONFIRMED_PATTERNS = [
     "japan tobacco",
     "imperial tobacco",
     "philip morris international",
-    "velo marketing",
     "skruf snus",
     "snusbolaget",
     "%snus%",          # snus is a tobacco product; the word has no other meaning

@@ -1,5 +1,12 @@
 # eliminate-cigarettes
 
+> **Correction, 26 December 2026.** Earlier versions wrongly named *Velo Marketing
+> Limited* as a British American Tobacco company. It is an unrelated agency whose
+> ads are for Cisco. They also gave Skruf Snus AB the wrong parent (it is Imperial
+> Brands) and labelled ads by advertiser name rather than by what the ad shows, so
+> many "snus" ads were really tobacco-free pouches. All earlier totals are
+> withdrawn while every ad is checked again. Do not cite them.
+
 Continuous surveillance of tobacco and nicotine advertising, built from the ad
 archives platforms are legally required to publish.
 
@@ -92,8 +99,8 @@ Researched but not acted on:
   the ASA's remit is advertising addressed to UK consumers, and **this corpus
   contains zero creatives served to GB.** Not few — none.
 
-  The trap was that UK-*registered* advertisers are all over the corpus: Velo
-  Marketing Limited (476 creatives), SNUS VIKINGS LTD (39), even Imperial
+  The trap was that UK-*registered* advertisers are all over the corpus: SNUS VIKINGS
+  LTD (39), even Imperial
   Tobacco Holdings (2007) Limited. Every one of them serves into EEA states and
   Turkey, never into the UK. Advertiser HQ is not ad reach, and reading the
   first as the second would have produced a complaint about ads that never

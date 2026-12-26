@@ -66,11 +66,9 @@ BIG_TOBACCO = {
     "japan tobacco": ("Japan Tobacco", Category.MIXED),
     "imperial tobacco": ("Imperial Brands", Category.MIXED),
     "philip morris international": ("Philip Morris International", Category.MIXED),
-    # BAT's tobacco-free nicotine pouch brand. Separate legal entity, and the
-    # product contains no tobacco, which matters for which clause applies.
-    "velo marketing": ("British American Tobacco", Category.POUCH),
-    # BAT-owned Swedish snus manufacturer.
-    "skruf snus": ("British American Tobacco", Category.SNUS),
+    # Owned by Imperial Brands since 2008. Its live ads are for ZONE, a
+    # tobacco-free pouch, so the company name does not settle the product.
+    "skruf snus": ("Imperial Brands", Category.MIXED),
 }
 
 # Independent nicotine retailers/manufacturers, verified by name specificity.
@@ -118,6 +116,9 @@ CONFIRMED_NOT_NICOTINE = {
     "kjells vapen ab": "Firearms retailer (SE). 'vapen' = weapons.",
     "vapenprodukter sverige ab": "Firearms/weapons products (SE).",
     "jp vapen ab": "Firearms retailer (SE).",
+    # Published as a BAT company until 26 December 2026. It is not: the ads are
+    # for Cisco and every topic is telecom, computing, business or jobs.
+    "velo marketing limited": "Marketing agency (GB) running Cisco ads. No link to BAT.",
     "advelo marketing solutions ou": "Marketing agency (EE). Matched 'velo marketing'.",
 }
 
