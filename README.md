@@ -6,7 +6,7 @@ Finds nicotine and tobacco ads in the public ad archives that big platforms must
 
 What we found in December 2026:
 
-- **Facebook and Instagram, Poland:** 88 running vape ads from 11 pages, each hidden among harmless versions that show an oil diffuser. The biggest had reached 290,126 accounts. Meta had already removed 123 earlier ads from 10 of those pages, but the pages could keep advertising. [Evidence](https://ahmet-dedeler.github.io/eliminate-cigarettes/poland.html)
+- **Facebook and Instagram, Poland:** 87 running vape ads from 11 pages, each hidden among harmless versions that show an oil diffuser. The biggest had reached 290,126 accounts. Meta had already removed 123 earlier ads from 10 of those pages, but the pages could keep advertising. [Evidence](https://ahmet-dedeler.github.io/eliminate-cigarettes/poland.html)
 - **Google:** 31 nicotine pouch ads in Denmark, Poland and the Netherlands, which ban them. Reported to Google on 27 December 2026.
 
 > **Correction, 26 December 2026.** Earlier versions wrongly named *Velo Marketing Limited* as a British American Tobacco company. It is an unrelated agency, and the ads of theirs we opened were for Cisco. They also gave Skruf Snus AB the wrong parent (it is Imperial Brands) and labelled ads by the advertiser's name instead of by what the ad shows. All earlier totals and the removal experiment are withdrawn. Please don't cite them.

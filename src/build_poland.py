@@ -107,7 +107,7 @@ def build(data: dict, removed: list[dict]) -> str:
 </div>
 {table(core, removed)}
 <div class=text>
-<p>Together the {len(core)} ads add up to {total:,} in reach. That is not a number of people, because the same account can see several of the ads. Meta says most were set to reach ages 18 to 44 or 45.</p>
+<p>Together the {len(core)} ads add up to {total:,} in reach. That is not a number of people, because the same account can see several of the ads. Most were set to reach ages 18 to 44 or 45. The largest group reached was 18 to 24, with 43% of the total and 58% for the biggest ad.</p>
 <p>Most of these ads name the same well-known company as the one paying. We have seen nothing that connects that company to them, and think the name was typed in falsely, so we don't repeat it here. Meta published it without catching it.</p>
 <h2>All {len(core)} ads</h2>
 <p>Each picture links to the ad in Meta's library, where you can click through its versions.</p>
@@ -123,7 +123,7 @@ def build(data: dict, removed: list[dict]) -> str:
 <h2>How we checked</h2>
 <ul>
 <li>We used Meta's public <a href="https://www.facebook.com/ads/library/">Ad Library</a> without signing in, opened every version of every ad, and looked at each vape picture.</li>
-<li>One more ad, reach 81,459, has the same text and decoys but its vape picture doesn't load. We left it out.</li>
+<li>One more ad, reach 81,459, has the same text and decoys but its vape picture doesn't load. We left it out. We also left out one ad for a tin that doesn't say what it holds.</li>
 <li>Reach is Meta's own estimate of how many EU accounts saw an ad at least once.</li>
 <li>“Already removed” counts ads marked “This content was removed because it didn't follow our Advertising Standards”. Meta hides what those ads showed and doesn't say which rule they broke. The <a href="https://github.com/Ahmet-Dedeler/eliminate-cigarettes/blob/main/evidence/meta-removed.json">full list</a> covers the ads the library loaded for us, so the real number may be higher.</li>
 <li>This isn't every such ad. Meta's search shows many more that have already ended.</li>

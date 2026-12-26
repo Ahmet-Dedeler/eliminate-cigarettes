@@ -15,12 +15,12 @@ Older notes had wrong companies, wrong totals and an invalid experiment. They ar
 **Google ads checked by eye:** 35, listed in `evidence/ads.json` with screenshots. 23 ran in Denmark, 9 in Poland (three of them the same ads as in Denmark), 2 in the Netherlands and 4 in Germany.
 
 **Vape ads on Facebook and Instagram in Poland.** This is the biggest thing found so far.
-- 88 running ads from 11 pages, each with one real vape version and three harmless ones showing an oil diffuser. Up to 290,126 accounts reached by a single ad, against 0 to 1,000 showings for most of the Google ads.
+- 87 running ads from 11 pages, each with one real vape version and three harmless ones showing an oil diffuser. Up to 290,126 accounts reached by a single ad, against 0 to 1,000 showings for most of the Google ads.
 - **Meta had already removed 123 ads from 10 of these 11 pages for breaking its ad rules, and all ten were still running vape ads.** Counted from the 469 ads the library listed for those pages, and checked by opening 221 of the ended ads one by one. Meta doesn't say which rule each one broke.
 - 18 more running vape ads: Best VAPE and Air Lab1 (Poland, no decoys), and decoy ads aimed at Czechia, Germany, Bulgaria, Belgium and Luxembourg.
 - We don't know if it is one group or several using the same kit.
 - The payer named on most of them is a well-known company that we have no reason to connect to them. Never write it as if it were involved.
-- One ad (1696769932095930) was left out because its vape picture doesn't load.
+- Two ads were left out: 1696769932095930, because its vape picture doesn't load, and 1120204077281628, because the tin in it doesn't say what it holds.
 - Meta also runs vape ads from single shops in the Netherlands, Hungary and France. Not written up yet.
 - SnusLab was left out: its videos say they show only caffeine pouches.
 
