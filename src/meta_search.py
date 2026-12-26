@@ -7,6 +7,7 @@ Search the public Meta Ad Library, signed out, and save every ad card found.
     uv run src/meta_search.py out.json "q:PL:active:jednorazówki" "page:PL:all:163111600212302"
 
 Each search is KIND:COUNTRY:STATUS:VALUE. KIND is q (words) or page (a page id), STATUS is active or all.
+It runs one search at a time with a pause, and stops if Meta refuses (HTTP 403).
 Results are leads. Open each one with src/meta_open.py before saying anything about it.
 """
 import sys,asyncio,json,re,urllib.parse
@@ -19,7 +20,8 @@ async def one(ctx,spec,sem):
     async with sem:
         p=await ctx.new_page(); n=None; R=[]
         try:
-            await p.goto(u,wait_until='domcontentloaded',timeout=25000)
+            r=await p.goto(u,wait_until='domcontentloaded',timeout=25000)
+            if r and r.status in (403,429): await p.close(); return spec,f'REFUSED {r.status}',[]
             try: await p.get_by_text(re.compile(r'^~?[\d,.]+ results?$|No ads match')).first.wait_for(timeout=12000)
             except Exception: pass
             m=re.search(r'~?[\d,.]+ results?|No ads match',await p.inner_text('body')); n=m and m[0]
@@ -33,7 +35,11 @@ async def one(ctx,spec,sem):
 async def main():
     async with async_playwright() as pw:
         b=await pw.chromium.launch(channel='chrome',headless=True); ctx=await b.new_context(locale='en-GB',viewport={'width':1300,'height':1600})
-        sem=asyncio.Semaphore(4); X=await asyncio.gather(*[one(ctx,s,sem) for s in sys.argv[2:]]); await b.close()
-    json.dump({s:{'n':n,'ads':R} for s,n,R in X},open(sys.argv[1],'w'),ensure_ascii=False)
-    for s,n,R in X: print(s,'|',n,'| got',len({r['id'] for r in R}))
+        sem=asyncio.Semaphore(1); X=[]
+        for spec in sys.argv[2:]:
+            r=await one(ctx,spec,sem); X.append(r); print(r[0],'|',r[1],'| got',len({a['id'] for a in r[2]}),flush=True)
+            json.dump({s:{'n':n,'ads':R} for s,n,R in X},open(sys.argv[1],'w'),ensure_ascii=False)
+            if str(r[1]).startswith('REFUSED'): print('Meta refused. Stopping, try again in a few hours.'); break
+            await asyncio.sleep(12)
+        await b.close()
 asyncio.run(main())
