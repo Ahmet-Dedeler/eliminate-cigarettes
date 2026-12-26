@@ -19,6 +19,7 @@ In December 2026 Google was still showing nicotine pouch ads in Denmark, Poland 
 | Match the product and country to the law | [docs/law.md](docs/law.md) |
 | Report it | [docs/where-to-report.md](docs/where-to-report.md) |
 | Publish | `python3 src/build_site.py` |
+| See whether reported ads stopped | `python3 src/follow_up.py` (scans about 14 GB) |
 
 Everything the scripts produce before the second step is a lead, not a finding. That includes the dossiers from `src/evidence.py`. Don't send them to anyone without opening the ads.
 
