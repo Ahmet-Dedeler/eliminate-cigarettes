@@ -43,6 +43,8 @@ Older notes had wrong companies, wrong totals and an invalid experiment. They ar
 **The July experiment is closed as invalid.** The reported ads were pouches, which the policy we cited doesn't mention.
 
 ## Next
+- **No emails to offices or groups yet.** Finish the search first, then send one complete message to each. Drafts are ready in `private/`.
+- Search the other EU countries for the same hidden ads.
 - Look at the reported ads again in one to two weeks and add the results to the site.
 - Regulators and health groups: see `docs/where-to-report.md`.
 - Look at the Facebook ads again too: which are gone, and which pages came back under new names.

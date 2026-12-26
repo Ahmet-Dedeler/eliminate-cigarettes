@@ -88,7 +88,7 @@ def build(data: dict, removed: list[dict]) -> str:
 <p><a href="./">All findings</a></p>
 <h1>Hidden vape ads on Facebook and Instagram in Poland</h1>
 <p>Poland bans e-cigarette ads and bans selling e-cigarettes online. On {checked} we found {len(core)} vape ads from {pages} Facebook pages running there anyway. The biggest one had reached <strong>{top['reach']:,} accounts</strong>.</p>
-<p>Each of these ads has four versions. One, in Polish or Russian, sells vapes. The other three show an oil diffuser, with text in Thai, Urdu and Arabic. We think the harmless versions are there to get past Meta's review, but only Meta can confirm that.</p>
+<p>Each of these ads has four versions. One, in Polish or Russian, sells vapes. The other three show an oil diffuser, with text in Thai, Arabic, and either Urdu or Tamil. We think the harmless versions are there to get past Meta's review, but only Meta can confirm that.</p>
 <p><strong>Meta already knows about most of these pages.</strong> It had removed {len(gone)} earlier ads from {warned} of the {pages} pages for breaking its ad rules. All {warned} could still advertise, and were running vape ads when we checked.</p>
 </header>
 <figure><img src="meta/four-versions.jpg" alt="Four versions of one ad: a vape for 37 zloty with Polish text, and three pictures of an oil diffuser with Thai, Urdu and Arabic text">
@@ -108,7 +108,7 @@ def build(data: dict, removed: list[dict]) -> str:
 {table(core, removed)}
 <div class=text>
 <p>Together the {len(core)} ads add up to {total:,} in reach. That is not a number of people, because the same account can see several of the ads. Most were set to reach ages 18 to 44 or 45. The largest group reached was 18 to 24, with 43% of the total and 58% for the biggest ad.</p>
-<p>Most of these ads name the same well-known company as the one paying. We have seen nothing that connects that company to them, and think the name was typed in falsely, so we don't repeat it here. Meta published it without catching it.</p>
+<p>Most of these ads name the same well-known company as the one paying. We have seen nothing that connects that company to them, and think the name may have been typed in falsely, so we don't repeat it here. </p>
 <h2>All {len(core)} ads</h2>
 <p>Each picture links to the ad in Meta's library, where you can click through its versions.</p>
 </div>
