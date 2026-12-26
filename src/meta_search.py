@@ -40,6 +40,6 @@ async def main():
             r=await one(ctx,spec,sem); X.append(r); print(r[0],'|',r[1],'| got',len({a['id'] for a in r[2]}),flush=True)
             json.dump({s:{'n':n,'ads':R} for s,n,R in X},open(sys.argv[1],'w'),ensure_ascii=False)
             if str(r[1]).startswith('REFUSED'): print('Meta refused. Stopping, try again in a few hours.'); break
-            await asyncio.sleep(12)
+            await asyncio.sleep(30)
         await b.close()
 asyncio.run(main())
