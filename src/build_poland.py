@@ -19,6 +19,7 @@ from build_site import day
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCE = ROOT / "evidence" / "meta-ads.json"
+REMOVED = ROOT / "evidence" / "meta-removed.json"
 OUT = ROOT / "docs" / "poland.html"
 
 STYLE = """
@@ -48,15 +49,16 @@ def by_page(ads: list[dict]) -> list[tuple[str, list[dict]]]:
     return sorted(pages.items(), key=lambda p: -sum(a["reach"] for a in p[1]))
 
 
-def table(ads: list[dict]) -> str:
+def table(ads: list[dict], removed: list[dict]) -> str:
     rows = "".join(
         f"<tr><td>{escape(name)}</td><td class=n>{len(mine)}</td><td class=n>{max(a['reach'] for a in mine):,}</td>"
+        f"<td class=n>{sum(r['page_id'] == mine[0]['page_id'] for r in removed)}</td>"
         f"<td>{escape(', '.join(sorted({c for a in mine for c in a['targeted']})))}</td><td>{day(min(a['started'] for a in mine))}</td></tr>"
         for name, mine in by_page(ads)
     )
     return (
         "<div class=scroll><table><thead><tr><th>Facebook page</th><th class=n>Running ads</th>"
-        "<th class=n>Reach of its biggest ad</th><th>Aimed at</th><th>Oldest one started</th></tr></thead>"
+        "<th class=n>Reach of its biggest ad</th><th class=n>Already removed by Meta</th><th>Aimed at</th><th>Oldest one started</th></tr></thead>"
         f"<tbody>{rows}</tbody></table></div>"
     )
 
@@ -68,12 +70,15 @@ def grid(ads: list[dict]) -> str:
     ) + "</div>"
 
 
-def build(data: dict) -> str:
+def build(data: dict, removed: list[dict]) -> str:
     core, other = split(data["ads"])
     top = max(core, key=lambda a: a["reach"])
     pages = len(by_page(core))
     total = sum(a["reach"] for a in core)
     checked = day(data["checked"])
+    core_pages = {a["page_id"] for a in core}
+    gone = [r for r in removed if r["page_id"] in core_pages]
+    warned = len({r["page_id"] for r in gone})
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hidden vape ads on Facebook and Instagram in Poland</title>
@@ -84,6 +89,7 @@ def build(data: dict) -> str:
 <h1>Hidden vape ads on Facebook and Instagram in Poland</h1>
 <p>Poland bans e-cigarette ads and bans selling e-cigarettes online. On {checked} we found {len(core)} vape ads from {pages} Facebook pages running there anyway. The biggest one had reached <strong>{top['reach']:,} accounts</strong>.</p>
 <p>Each of these ads has four versions. One, in Polish or Russian, sells vapes. The other three show an oil diffuser, with text in Thai, Urdu and Arabic. We think the harmless versions are there to get past Meta's review, but only Meta can confirm that.</p>
+<p><strong>Meta already knows about most of these pages.</strong> It had removed {len(gone)} earlier ads from {warned} of the {pages} pages for breaking its ad rules. All {warned} could still advertise, and were running vape ads when we checked.</p>
 </header>
 <figure><img src="meta/four-versions.jpg" alt="Four versions of one ad: a vape for 37 zloty with Polish text, and three pictures of an oil diffuser with Thai, Urdu and Arabic text">
 <figcaption>The four versions of one ad, as Meta's Ad Library shows them. This page calls itself “Zabka” but we have seen nothing that connects it to the Żabka shops.</figcaption></figure>
@@ -99,7 +105,7 @@ def build(data: dict) -> str:
 <h2>The pages</h2>
 <p>They use the same diffuser pictures, and many share the same sales text and take orders through Telegram. That suggests one group or one shared toolkit. Some pages had a different name before, so they may have been taken over from their owners.</p>
 </div>
-{table(core)}
+{table(core, removed)}
 <div class=text>
 <p>Together the {len(core)} ads add up to {total:,} in reach. That is not a number of people, because the same account can see several of the ads. Meta says most were set to reach ages 18 to 44 or 45.</p>
 <p>Most of these ads name the same well-known company as the one paying. We have seen nothing that connects that company to them, and think the name was typed in falsely, so we don't repeat it here. Meta published it without catching it.</p>
@@ -111,7 +117,7 @@ def build(data: dict) -> str:
 <h2>{len(other)} more vape ads we found</h2>
 <p>These are either aimed at other countries (Czechia, Germany, Bulgaria, Belgium and Luxembourg) or come from ordinary vape shops that don't hide what they sell.</p>
 </div>
-{table(other)}
+{table(other, removed)}
 {grid(other)}
 <div class=text>
 <h2>How we checked</h2>
@@ -119,6 +125,7 @@ def build(data: dict) -> str:
 <li>We used Meta's public <a href="https://www.facebook.com/ads/library/">Ad Library</a> without signing in, opened every version of every ad, and looked at each vape picture.</li>
 <li>One more ad, reach 81,459, has the same text and decoys but its vape picture doesn't load. We left it out.</li>
 <li>Reach is Meta's own estimate of how many EU accounts saw an ad at least once.</li>
+<li>“Already removed” counts ads marked “This content was removed because it didn't follow our Advertising Standards”. Meta hides what those ads showed and doesn't say which rule they broke. The <a href="https://github.com/Ahmet-Dedeler/eliminate-cigarettes/blob/main/evidence/meta-removed.json">full list</a> covers the ads the library loaded for us, so the real number may be higher.</li>
 <li>This isn't every such ad. Meta's search shows many more that have already ended.</li>
 <li>We are reporting the ads to Meta. Results will be added here.</li>
 </ul>
@@ -130,7 +137,7 @@ def build(data: dict) -> str:
 
 
 def main() -> None:
-    OUT.write_text(build(json.loads(SOURCE.read_text())), encoding="utf-8")
+    OUT.write_text(build(json.loads(SOURCE.read_text()), json.loads(REMOVED.read_text())["removed"]), encoding="utf-8")
     print(f"wrote {OUT.relative_to(ROOT)}")
 
 

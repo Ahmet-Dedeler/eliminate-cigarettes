@@ -6,7 +6,7 @@ Finds nicotine and tobacco ads in the public ad archives that big platforms must
 
 What we found in December 2026:
 
-- **Facebook and Instagram, Poland:** 88 running vape ads from 11 pages, each hidden among harmless versions that show an oil diffuser. The biggest had reached 290,126 accounts. [Evidence](https://ahmet-dedeler.github.io/eliminate-cigarettes/poland.html)
+- **Facebook and Instagram, Poland:** 88 running vape ads from 11 pages, each hidden among harmless versions that show an oil diffuser. The biggest had reached 290,126 accounts. Meta had already removed 123 earlier ads from 10 of those pages, but the pages could keep advertising. [Evidence](https://ahmet-dedeler.github.io/eliminate-cigarettes/poland.html)
 - **Google:** 31 nicotine pouch ads in Denmark, Poland and the Netherlands, which ban them. Reported to Google on 27 December 2026.
 
 > **Correction, 26 December 2026.** Earlier versions wrongly named *Velo Marketing Limited* as a British American Tobacco company. It is an unrelated agency, and the ads of theirs we opened were for Cisco. They also gave Skruf Snus AB the wrong parent (it is Imperial Brands) and labelled ads by the advertiser's name instead of by what the ad shows. All earlier totals and the removal experiment are withdrawn. Please don't cite them.
@@ -23,7 +23,7 @@ What we found in December 2026:
 | Match the product and country to the law | [docs/law.md](docs/law.md) |
 | Report it | [docs/where-to-report.md](docs/where-to-report.md) |
 | Publish | `python3 src/build_site.py` and `python3 src/build_poland.py` |
-| See whether reported ads stopped | `python3 src/follow_up.py` (scans about 14 GB) |
+| See whether reported ads stopped | Google: `python3 src/follow_up.py` (scans about 14 GB). Meta: `uv run src/meta_status.py` |
 
 Everything the scripts produce before the second step is a lead, not a finding. That includes the dossiers from `src/evidence.py`. Don't send them to anyone without opening the ads.
 
