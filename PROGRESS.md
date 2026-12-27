@@ -55,7 +55,7 @@ Older notes had wrong companies, wrong totals and an invalid experiment. They ar
 **The July experiment is closed as invalid.** The reported ads were pouches, which the policy we cited doesn't mention.
 
 ## Next
-- Get the Danish and Dutch letters delivered from another mailbox. Don't write to the other offices again before they reply or a normal waiting time has passed.
+- Get the Danish and Dutch letters delivered: they are ready, and Ahmet sends them from another mailbox with one command. Don't use AgentMail for new letters to offices, because some servers refuse it. Don't write to the other offices again before they reply or a normal waiting time has passed.
 - Search the other EU countries, and Turkey, for the same hidden ads. Meta refused us again at 04:54 on 27 December, so this waits for another day.
 - Look at the reported ads again in one to two weeks and add the results to the site.
 - At every check from 29 December on, run `private/turkiye/durum.sh` to see which reported shops and pages are gone, and compare it with `durum-2026-12-27.txt` next to it.
