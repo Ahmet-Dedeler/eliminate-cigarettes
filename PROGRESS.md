@@ -58,6 +58,6 @@ Older notes had wrong companies, wrong totals and an invalid experiment. They ar
 - Get the Danish and Dutch letters delivered from another mailbox. Don't write to the other offices again before they reply or a normal waiting time has passed.
 - Search the other EU countries, and Turkey, for the same hidden ads. Meta refused us again at 04:54 on 27 December, so this waits for another day.
 - Look at the reported ads again in one to two weeks and add the results to the site.
-- In early January, run `private/turkiye/durum.sh` to see which reported shops and pages are gone, and compare it with `durum-2026-12-27.txt` next to it.
+- At every check from 29 December on, run `private/turkiye/durum.sh` to see which reported shops and pages are gone, and compare it with `durum-2026-12-27.txt` next to it.
 - Regulators and health groups: see `docs/where-to-report.md`.
 - Look at the Facebook ads again too: which are gone, and which pages came back under new names.
