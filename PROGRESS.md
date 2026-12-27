@@ -38,7 +38,11 @@ Older notes had wrong companies, wrong totals and an invalid experiment. They ar
 
 **Reported to the companies the shops use:** InPost, Stripe, Hostinger and Netlify, one message each on 27 December. InPost sent an automatic receipt, no real answers yet. Don't write to them again before they reply or a normal waiting time has passed.
 
-**Polish letters:** sent on 27 December, one each, to customs (KAS), the trade inspectorate in Warsaw, and a Polish coalition that can file the prepared complaint about Meta. Letters for Denmark, Germany, the Netherlands and two EU-wide or international groups wait for the search of other EU countries, so each gets one complete message.
+**Polish letters:** sent on 27 December, one each, to customs (KAS), the trade inspectorate in Warsaw, and a Polish coalition that can file the prepared complaint about Meta.
+
+**Other letters, 27 December, 06:11:** sent once each to vzbv (Germany), Smoke Free Partnership, the Campaign for Tobacco-Free Kids and the Turkish Thoracic Society (Türk Toraks Derneği). The letters to the Danish Consumer Ombudsman and Rookpreventie Jeugd **bounced**: their mail servers refuse our mail service's shared domain because it is on a spam blocklist. The addresses are right, and Denmark's complaint form was still down. Our other letters may have landed in spam for the same reason.
+
+**What has gone offline so far:** nothing. On 27 December at 06:10 all 44 Turkish shops, the five Netlify pages and the four shops named to Hostinger that we rechecked still answered. Three of the Turkish shops only showed a browser check.
 
 **Outcome of the 31 Google and 54 confirmed Meta reports, read on 27 December at about 03:00:** receipts only, no decisions yet.
 
@@ -51,8 +55,9 @@ Older notes had wrong companies, wrong totals and an invalid experiment. They ar
 **The July experiment is closed as invalid.** The reported ads were pouches, which the policy we cited doesn't mention.
 
 ## Next
-- **No emails to offices or groups yet.** Finish the search first, then send one complete message to each. Drafts are ready in `private/`.
-- Search the other EU countries for the same hidden ads.
+- Get the Danish and Dutch letters delivered from another mailbox. Don't write to the other offices again before they reply or a normal waiting time has passed.
+- Search the other EU countries, and Turkey, for the same hidden ads. Meta refused us again at 04:54 on 27 December, so this waits for another day.
 - Look at the reported ads again in one to two weeks and add the results to the site.
+- In early January, run `private/turkiye/durum.sh` to see which reported shops and pages are gone, and compare it with `durum-2026-12-27.txt` next to it.
 - Regulators and health groups: see `docs/where-to-report.md`.
 - Look at the Facebook ads again too: which are gone, and which pages came back under new names.
