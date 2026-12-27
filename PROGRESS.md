@@ -32,7 +32,7 @@ Older notes had wrong companies, wrong totals and an invalid experiment. They ar
 - Skruf's ZONE ads in Denmark and Finland: Swedish text and small numbers, probably meant for Sweden.
 - Tabakwaren Vorfeld and Karlbergs: Google doesn't show us these ads from Turkey.
 
-**Reported to Google:** the 31 ads from Denmark, Poland and the Netherlands. The reason given is Google's own rule that ads must follow the law where they are shown. Five of them were sent twice by mistake because of a script error.
+**Reported to Google:** the 31 ads from Denmark, Poland and the Netherlands. The reason given is Google's own rule that ads must follow the law where they are shown. Five of them were sent twice by mistake because of a script error. Two more were sent again because the first try showed no confirmation, so Google may have those twice too. We saved the confirmation page for 28 of the 31. Don't resend any.
 
 **Reported to Meta:** 54 ads confirmed and 1 sent without a confirmation, all on 27 December. 45 are among the 87 hidden ads, the rest are other vape shops. We stopped there on purpose: they came from one personal account, and many quick reports can get it limited. **Don't send reports in bulk.** Reason given: "Selling or promoting restricted items" and then "Tobacco".
 
@@ -42,9 +42,9 @@ Older notes had wrong companies, wrong totals and an invalid experiment. They ar
 
 **Other letters, 27 December, 06:11:** sent once each to vzbv (Germany), Smoke Free Partnership, the Campaign for Tobacco-Free Kids and the Turkish Thoracic Society (Türk Toraks Derneği). The letters to the Danish Consumer Ombudsman and Rookpreventie Jeugd **bounced**: their mail servers refuse our mail service's shared domain because it is on a spam blocklist. The addresses are right, and Denmark's complaint form was still down. Our other letters may have landed in spam for the same reason.
 
-**What has gone offline so far:** nothing. On 27 December at 06:10 all 44 Turkish shops, the five Netlify pages and the four shops named to Hostinger that we rechecked still answered. Three of the Turkish shops only showed a browser check.
+**What has gone offline so far:** nothing. On 27 December at 06:10, and again at 10:12, all 44 Turkish shops, the five Netlify pages and the four shops named to Hostinger that we rechecked still answered. Three of the Turkish shops only showed a browser check.
 
-**Outcome of the 31 Google and 54 confirmed Meta reports, read on 27 December at about 03:00:** receipts only, no decisions yet.
+**Outcome of the 31 Google and 54 confirmed Meta reports, read on 27 December at about 03:00:** no decisions yet.
 
 **Turkey, checked 27 December:** online sale is banned (Law 4207 art. 3(11)), and the law orders such sites blocked (Law 4733 art. 8(5)(k)). Even so, 44 shops selling vapes, IQOS or cigarettes were open from an ordinary Turkish connection, 19 of them on .tr addresses. Eight look like one shop under different names. Two other shop names keep being registered with a new number: ten numbered addresses for one were registered between 21 September and 26 December, and six for the other between 3 October and 22 December. The list is not published, so it doesn't advertise them. A complaint is ready for Ahmet to file, because it needs a national ID number. All 44 addresses are in its text, because the form may take only images as attachments. On 27 December, reports about 17 of the .tr shops went to the companies behind their addresses (Atak Domain, Gnet and Natro), and one to tawk.to, whose chat account runs on all eight linked shops. Namecheap got one about the 11 shops whose addresses it registered. Six shops say on their own pages which courier carries their orders: four name Aras Kargo and two name Yurtiçi Kargo. That is the shops' claim and doesn't show the couriers know. Both couriers' own rules exclude these shipments. A report for each is written, but not sent: neither publishes an email address, and their forms need a CAPTCHA or an ID number, so Ahmet has to file them. Some other shops didn't open because of the connection's Safe Internet filter, so don't count those as blocked by the state.
 
@@ -59,6 +59,8 @@ Older notes had wrong companies, wrong totals and an invalid experiment. They ar
 - File the Turkish complaint and the two courier reports (Ahmet only, the texts are ready).
 - Search the other EU countries, and Turkey, for the same hidden ads. Meta refused us again at 04:54 on 27 December, so this waits for another day.
 - Look at the reported ads again in one to two weeks and add the results to the site.
-- At every check from 29 December on, run `private/turkiye/durum.sh` to see which reported shops and pages are gone, and compare it with `durum-2026-12-27.txt` next to it.
+- At every check from 29 December on, run `private/turkiye/durum.sh` to see which reported shops and pages are gone, and compare it with `durum-2026-12-27.txt` next to it. A browser check or a filter page counts as unknown, not offline.
+- At the same checks, read the project inbox (nicotine-ad-evidence@agentmail.to) and summarise any replies for Ahmet. Don't answer them.
+- Keep the Facebook search for another day than 29 December, so it doesn't use up the slow Meta check.
 - Regulators and health groups: see `docs/where-to-report.md`.
 - Look at the Facebook ads again too: which are gone, and which pages came back under new names.
