@@ -40,6 +40,10 @@ Older notes had wrong companies, wrong totals and an invalid experiment. They ar
 
 **Polish letters:** sent on 27 December, one each, to customs (KAS), the trade inspectorate in Warsaw, and a Polish coalition that can file the prepared complaint about Meta. Letters for Denmark, Germany, the Netherlands and two EU-wide or international groups wait for the search of other EU countries, so each gets one complete message.
 
+**Outcome of the 31 Google and 54 confirmed Meta reports, read on 27 December at about 03:00:** receipts only, no decisions yet.
+
+**Turkey, checked 27 December:** online sale is banned (Law 4207 art. 3(11)), and the law orders such sites blocked (Law 4733 art. 8(5)(k)). Even so, 44 shops selling vapes or IQOS were open from an ordinary Turkish connection, 19 of them on .tr addresses. Eight look like one shop under different names. The list is not published, so it doesn't advertise them. A complaint is ready for Ahmet to file, because it needs a national ID number. Some other shops didn't open because of the connection's Safe Internet filter, so don't count those as blocked by the state.
+
 **Going too fast:** opening about 200 library pages at once got us refused (HTTP 403) on 27 December. `src/meta_status.py` now opens one every few seconds and stops if refused.
 
 **TikTok:** not checked. Its library asks for a CAPTCHA.
