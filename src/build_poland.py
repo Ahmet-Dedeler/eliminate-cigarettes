@@ -135,8 +135,11 @@ def build(data: dict, removed: list[dict]) -> str:
 <li>Reach is Meta's own estimate of how many EU accounts saw an ad at least once.</li>
 <li>“Already removed” counts ads marked “This content was removed because it didn't follow our Advertising Standards”. Meta hides what those ads showed and doesn't say which rule they broke. The <a href="https://github.com/Ahmet-Dedeler/eliminate-cigarettes/blob/main/evidence/meta-removed.json">full list</a> covers the ads the library loaded for us, so the real number may be higher.</li>
 <li>This isn't every such ad. Meta's search shows many more that have already ended.</li>
-<li>We reported 45 of these 87 ads to Meta on 27 December 2026, some from every page. Results will be added here.</li>
+<li>We reported 45 of these 87 ads to Meta on 27 December 2026, some from every page.</li>
 </ul>
+<h2>Results</h2>
+<p><strong>29 December 2026: no result yet.</strong> We tried twice to check whether the ads we reported are gone. Meta's library refused both times before any ad opened. So we don't know yet if the reports made a difference.</p>
+<p>When the check works, we will compare the ads we reported with the ones we didn't, page by page. Even then it can't prove much: we didn't pick the reported ads at random. They were mostly the ones with the biggest reach.</p>
 <p>The data is in <a href="https://github.com/Ahmet-Dedeler/eliminate-cigarettes/blob/main/evidence/meta-ads.json">evidence/meta-ads.json</a>. Shop addresses are left out so this page doesn't advertise them. Regulators and journalists can ask for them at nicotine-ad-evidence@agentmail.to.</p>
 <p>A project by Ahmet Dedeler. Free to reuse with a link.</p>
 </div>
