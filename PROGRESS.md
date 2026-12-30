@@ -59,13 +59,13 @@ Older notes had wrong companies, wrong totals and an invalid experiment. They ar
 **Meta ads: no result.** The checks at 11:00 and 14:03 were both refused (HTTP 403) before any ad opened, so we don't know if the reported ads went faster than the others. Don't read this as "nothing changed". We stopped after two tries. Meta may be refusing this connection or the automatic browser itself, not only our speed.
 
 **Turkish shops:** no shop is confirmed offline. Our check couldn't open 11 of the 44:
-- Eight are the linked .com.tr shops. Their registrar, Atak Domain, wrote on 28 December that it had suspended the domain, and its suspension servers are now in the record of all eight. But the shops' old name servers are still in there too, so the shops still open on many connections. A reply asking Atak to fix that is written, not sent.
+- Eight are the linked .com.tr shops. Their registrar, Atak Domain, wrote on 28 December that it had suspended the domain, and its suspension servers are now in the record of all eight. But the shops' old name servers are still in there too, so the shops still open on many connections. A reply asking Atak to fix that was sent on 30 December; all eight still opened that morning.
 - Three are blocked only by the Safe Internet filter on our own connection. They count as unknown.
 
-**Replies:** Hostinger wants a separate report for each of the five domains (written, not sent). InPost couldn't match the contact details to a sender. vzbv thanked us and doesn't say what it will do. Stripe and Namecheap sent automatic receipts. No reply from Netlify, tawk.to, Gnet, Natro or the Polish offices in this inbox yet.
+**Replies:** Hostinger wants a separate report for each of the five domains. All five were sent on 30 December; the five shops still opened that morning. InPost couldn't match the contact details to a sender. vzbv thanked us and doesn't say what it will do. Stripe and Namecheap sent automatic receipts. No reply from Netlify, tawk.to, Gnet, Natro or the Polish offices in this inbox yet.
 
 ## Next
-- Get the Danish and Dutch letters delivered: they are ready, and Ahmet sends them from another mailbox with one command. Don't use AgentMail for new letters to offices, because some servers refuse it. Don't write to the other offices again before they reply or a normal waiting time has passed.
+- The Danish and Dutch letters were sent again from another mailbox on 27 December; the Danish office confirmed it received its letter. Don't use AgentMail for new letters to offices, because some servers refuse it. Don't write to the other offices again before they reply or a normal waiting time has passed.
 - File the Turkish complaint and the two courier reports (Ahmet only, the texts are ready).
 - Search the other EU countries, and Turkey, for the same hidden ads. Meta refused us again at 04:54 on 27 December and twice on 29 December, so this waits for another day.
 - Run `uv run src/meta_status.py` again on another day, once, and not on the same day as the Facebook search. Then compare "yes" with "no" in `private/poland/ads.csv`, page by page. Leave out the unconfirmed one and 2518591068882508, which Meta removed before our reports. Put the result on the Poland page.
